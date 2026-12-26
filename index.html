@@ -1,0 +1,1296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Cijin · Island of Seafood Delights | CyberFair Entry Website</title>
+<link rel="stylesheet" href="assets/734311c869ce.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2f7f5; --surface:#ffffff; --ink:#17323a; --muted:#55707a; --line:#d8e6e2;
+  --sea:#0e6b7a; --sea-deep:#084a57; --coral:#e4572e; --sand:#f6c453; --chip:#e8f2f1;
+  --spot:#0e6b7a; --food:#c2410c; --trans:#6d5bd0; --shadow:0 10px 30px rgba(8,74,87,.12);
+  --ph:#e3efec; --ph-line:#9fc4bd;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0c1a1e;--surface:#13262b;--ink:#e8f2f0;--muted:#a7bfc2;--line:#24414a;--sea:#3fb3c4;--sea-deep:#7fd1dd;--coral:#ff8a5c;--sand:#f6c453;--chip:#1a343b;--spot:#3fb3c4;--food:#ff9a66;--trans:#b3a6ff;--shadow:0 10px 30px rgba(0,0,0,.35);--ph:#16303a;--ph-line:#35606e}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;line-height:1.7;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,a{min-height:40px}
+img{max-width:100%;display:block}
+h1,h2,h3{line-height:1.35}
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(160deg,#0a5a6b 0%,#0e6b7a 45%,#12839a 100%)}
+.hero .waves{position:absolute;inset:auto 0 0 0;height:90px;opacity:.35;pointer-events:none}
+.hero-in{position:relative;max-width:1180px;margin:0 auto;padding:34px 20px 44px}
+.hero h1{font-family:"Noto Serif TC",serif;font-size:clamp(2.1rem,6vw,3.6rem);margin:.35em 0 .15em}
+.hero .subtitle{font-size:clamp(1rem,2.6vw,1.25rem);font-weight:700;color:var(--sand);margin:0}
+.hero p.intro{max-width:680px;margin:14px 0 0;color:#eaf6f4;font-size:1.18rem;line-height:1.85}
+.mainnav{position:sticky;top:0;z-index:40;background:#3d332d;color:#fff;box-shadow:0 2px 14px rgba(0,0,0,.28)}
+.mainnav-in{max-width:1440px;margin:0 auto;padding:0 20px;display:flex;flex-wrap:wrap;align-items:stretch;justify-content:space-between;gap:4px 14px;min-height:68px}
+.mainnav .brand{display:inline-flex;align-items:center;gap:12px;flex:0 0 auto;border:0;background:none;color:#fff;font:inherit;font-weight:900;font-size:1.14rem;letter-spacing:.01em;padding:0;cursor:pointer;white-space:nowrap;text-align:left}
+.mainnav .brand svg{width:30px;height:30px;flex:0 0 auto;color:#ff5a76}
+.mainnav .brand:hover{color:#f6c453}
+.mainnav .menu{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:flex-end}
+.mainnav .menu button{flex:0 0 auto;border:0;background:none;color:#fff;font:inherit;font-weight:700;font-size:1.02rem;padding:10px 8px;cursor:pointer;border-bottom:4px solid transparent;white-space:nowrap}
+.mainnav .menu button:hover{color:#f6c453;background:rgba(255,255,255,.07)}
+.mainnav .menu button[aria-selected="true"]{color:#f6c453;border-bottom-color:#f6c453}
+.mainnav button:focus-visible{outline:3px solid #f6c453;outline-offset:-3px}
+.hero[hidden]{display:none}
+@media (max-width:1260px){
+  .mainnav-in{padding:0 18px;gap:10px}
+  .mainnav .brand{font-size:1.12rem;gap:9px}
+  .mainnav .brand svg{width:26px;height:26px}
+  .mainnav .menu button{font-size:1.06rem;padding:0 7px}
+}
+.wrap{max-width:1180px;margin:0 auto;padding:26px 20px 10px;font-size:1.18rem;line-height:1.8}
+.panel[hidden]{display:none}
+.panel>h2{font-family:"Noto Serif TC",serif;font-size:1.85rem;margin:6px 0 4px}
+.panel>.lead{color:var(--muted);max-width:760px;margin:0 0 22px}
+#panel-home>.lead{font-size:1.18rem;line-height:1.85;max-width:880px}
+#panel-home>.prose{max-width:900px}
+#panel-home>.prose p{font-size:1.18rem;line-height:1.85}
+section.block{margin-top:40px}
+section.block>h3.sec{font-family:"Noto Serif TC",serif;font-size:1.55rem;margin:0 0 6px;scroll-margin-top:84px}
+section.block>.sub{color:var(--muted);margin:0 0 18px;max-width:760px}
+#refs-map{scroll-margin-top:76px}
+figure.ph{margin:0}
+.ph-box{border:2px dashed var(--ph-line);background:repeating-linear-gradient(45deg,var(--ph),var(--ph) 14px,transparent 14px,transparent 28px);border-radius:14px;min-height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:18px 14px;color:var(--sea-deep)}
+.ph-box svg{width:40px;height:40px;opacity:.75}
+.ph-box .ph-title{font-weight:900}
+.ph-box .ph-file{font-size:.85rem;color:var(--muted);font-family:ui-monospace,monospace}
+figure.ph figcaption{font-size:.9rem;color:var(--muted);padding:8px 4px 0;text-align:center}
+.ph-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.info{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.info h3{margin:0 0 8px;font-size:1.12rem}
+.info p,.info li{color:var(--muted)}
+.info p{margin:0 0 10px}.info p:last-child{margin-bottom:0}
+.info ul{margin:0;padding-left:1.25em}
+.info .tag{display:inline-block;background:var(--chip);color:var(--sea-deep);border-radius:999px;padding:2px 12px;font-size:.82rem;font-weight:900;margin-bottom:10px}
+.prose{max-width:820px}
+.prose h4{font-family:"Noto Serif TC",serif;font-size:1.2rem;margin:22px 0 10px}
+.prose h4:first-child{margin-top:6px}
+.prose p{margin:0 0 14px}
+.prose b{color:var(--sea-deep)}
+.navcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.navcard{background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:0;overflow:hidden;text-align:left;font:inherit;color:var(--ink);cursor:pointer;width:100%;display:flex;flex-direction:column}
+.navcard:hover{border-color:#e91e63;box-shadow:var(--shadow)}
+.navcard:focus-visible{outline:3px solid #e91e63;outline-offset:2px}
+.navcard>img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center}
+.navcard>img.pos-people{object-position:center 18%}
+.navcard>img.pos-map{object-position:26% center}
+.navcard .body{display:flex;flex-direction:column;flex:1;padding:16px 20px 20px}
+.navcard h3{margin:0 0 8px;font-size:1.22rem;text-align:center;color:#d81b60}
+@media (prefers-color-scheme:dark){.navcard h3{color:#ff7aa8}.navcard:hover{border-color:#ff7aa8}}
+.navcard p{margin:0;color:var(--muted);font-size:1.18rem;line-height:1.7}
+.navcard .go{display:inline-block;font-size:1rem;margin-top:auto;padding-top:14px;color:var(--coral);font-weight:900}
+.video-wrap{max-width:960px;margin:0 auto}
+.video-wrap video{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:16px;background:#000;box-shadow:var(--shadow)}
+.video-wrap figcaption{color:var(--muted);font-size:.95rem;text-align:center;padding:12px 8px 0}
+@media (max-width:1030px){
+  .mainnav-in{flex-wrap:wrap;padding:0;gap:0;min-height:0}
+  .mainnav .brand{min-height:54px;padding:6px 14px;font-size:1.04rem;white-space:normal}
+  .mainnav .brand svg{width:26px;height:26px}
+  .mainnav .menu{flex:1 1 100%;justify-content:flex-start;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14)}
+  .mainnav .menu button{flex:1 1 18%;min-height:50px;padding:0 2px;font-size:.98rem}
+}
+.subnav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.subnav a{display:inline-flex;align-items:center;font-size:1rem;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 18px;font-weight:900;text-decoration:none}
+.subnav a:hover{border-color:var(--sea);color:var(--sea)}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:16px}
+.gcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.gcard .ph-box{border:0;border-radius:0;min-height:140px}
+.gcard>img{width:100%;height:200px;object-fit:cover}
+figure.photo{margin:0}
+figure.photo img{width:100%;height:250px;object-fit:cover;border-radius:14px;cursor:zoom-in}
+figure.photo-full img{width:100%;height:auto;display:block;object-fit:contain;object-position:top;border-radius:14px}
+figure.photo figcaption{font-size:.9rem;color:var(--muted);padding:8px 4px 0;text-align:center}
+figure.photo-wide{margin:16px 0 0}
+figure.photo-wide img{width:100%;max-width:100%;height:auto;display:block;border-radius:14px;cursor:zoom-in}
+figure.photo-wide figcaption{font-size:.9rem;color:var(--muted);padding:8px 4px 0;text-align:center}
+.food-story>p{max-width:820px;margin:0 0 6px}
+.food-story figure.photo-wide{max-width:760px;margin:18px 0 0}
+.food-story figure.photo-wide.narrow{max-width:560px}
+figure.photo-wide.match-above img{aspect-ratio:656/336;object-fit:cover;object-position:center}
+figure.photo-wide.match-seafood img{aspect-ratio:764/430;object-fit:cover;object-position:center 12%}
+.hero .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(6,58,70,.82),rgba(10,90,107,.55) 55%,rgba(18,131,154,.45))}
+.hero-in{z-index:1}
+.quote{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.quote .who{font-weight:900;color:var(--sea-deep)}
+.quote p{color:var(--muted);margin:8px 0 0}
+.quote .qa{margin-top:12px}
+.quote .qa b{color:var(--ink)}
+.quote figure{margin:12px 0 4px}
+.quote .quote-photos{display:grid;grid-template-columns:1fr;gap:10px}
+.quote .quote-photos img{width:100%;height:auto;object-fit:contain;border-radius:12px;cursor:zoom-in}
+.quote figcaption{font-size:.9rem;color:var(--muted);text-align:center;padding-top:8px}
+.quote .ph-box{min-height:0;aspect-ratio:8/3;margin:12px 0 4px;padding:12px}
+.gcard .body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.gcard h3{margin:0 0 2px;font-size:1.15rem}
+.gcard .meta{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+.gcard p{margin:0 0 10px;color:var(--muted)}
+.gcard .sig{color:var(--ink)} .gcard .sig b{color:var(--coral)}
+.gcard .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.stars{color:#e8a13a;font-weight:900;letter-spacing:.08em}
+.mapbtn{border:1.5px solid var(--sea);background:none;color:var(--sea);border-radius:999px;padding:6px 16px;font:inherit;font-size:1rem;font-weight:900;cursor:pointer}
+.mapbtn:hover{background:var(--sea);color:#fff}
+.tbl-wrap{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow-x:auto}
+.tbl-wrap table{min-width:560px}
+.tbl-wrap.topic-info table{min-width:0}
+.tbl-scroll{overflow-x:auto}
+.tbl-scroll table{min-width:540px}
+td.pct{text-align:center;vertical-align:middle;font-weight:900;color:var(--coral);white-space:nowrap}
+th.pct{text-align:center}
+.contrib-items{margin:0;padding-left:1.2em}
+.contrib-items li{margin:2px 0}
+table{width:100%;border-collapse:collapse;line-height:1.65}
+th,td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:break-word}
+thead th{background:var(--chip);color:var(--sea-deep)}
+tbody tr:last-child td{border-bottom:0}
+td.time{font-weight:900;color:var(--coral);white-space:nowrap}
+td .note{color:var(--muted);font-size:.92rem}
+.topic-info th{font-size:1.18rem;line-height:1.5;padding:7px 18px}
+.topic-info td{font-size:1.18rem;line-height:1.55;padding:7px 18px;overflow-wrap:break-word}
+@media (max-width:640px){.topic-info th{padding:6px 10px}.topic-info td{padding:6px 10px}}
+.notebox{background:var(--chip);border-radius:14px;padding:14px 18px;color:var(--sea-deep);margin-top:14px}
+.notebox p{margin:0}
+.worklog{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px}
+.worklog>p{margin:0 0 14px;color:var(--muted);max-width:860px}
+.worklog>p:last-of-type{margin-bottom:18px}
+.worklog dl{margin:0;display:grid;gap:0}
+.worklog .entry{display:grid;grid-template-columns:1fr;gap:4px;padding:14px 0;border-top:1px solid var(--line)}
+.worklog dt{color:#1d4ed8;font-weight:900}
+.worklog dd{margin:0;color:var(--muted);max-width:860px}
+.worklog dd p{margin:0 0 10px}.worklog dd p:last-child{margin-bottom:0}
+.worklog ol{margin:6px 0 0;padding-left:1.4em}
+@media (prefers-color-scheme:dark){.worklog dt{color:#7db4ff}}
+@media (max-width:640px){.worklog{padding:18px}}
+.filters{position:sticky;top:68px;z-index:20;background:var(--bg);padding:12px 0 10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.filters button{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 20px;font:inherit;font-size:1rem;font-weight:700;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--sea);border-color:var(--sea);color:#fff}
+.filters .count{margin-left:auto;color:var(--muted);font-size:.92rem}
+.layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px;align-items:start}
+.mapbox{font-size:1rem;position:sticky;top:140px;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+#map{height:560px;width:100%}
+.map-fallback{display:none}
+.map-fallback img{width:100%;height:auto}
+.map-note{padding:10px 16px;font-size:.88rem;color:var(--muted);border-top:1px solid var(--line)}
+.map-note a{color:var(--sea);display:inline-flex;align-items:center}
+.pin{width:28px;height:28px;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);background:var(--sea);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.8rem;border:2px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.35);cursor:pointer}
+.pin>*{transform:rotate(45deg)}
+.pin--food{background:var(--coral)} .pin--trans{background:var(--trans)}
+.pin--on{background:var(--sand);color:#17323a;width:34px;height:34px;font-size:.95rem;z-index:5}
+.list{display:grid;gap:14px}
+.card{background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;cursor:pointer;transition:border-color .15s,box-shadow .15s;scroll-margin-top:156px}
+.card:hover{border-color:var(--sea)}
+.card.map-selected{border-color:var(--coral);box-shadow:var(--shadow)}
+.card[hidden]{display:none}
+.card-top{display:flex;gap:12px;align-items:flex-start}
+.num{font-size:1rem;flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:var(--sea);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+.num.food{background:var(--coral)} .num.trans{background:var(--trans)}
+.card h3{margin:2px 0 2px;font-size:1.12rem}
+.chip{display:inline-block;background:var(--chip);color:var(--sea-deep);border-radius:999px;padding:1px 10px;font-size:.8rem;font-weight:700;vertical-align:2px;margin-left:6px}
+.card p{margin:8px 0 0;color:var(--muted)}
+.card .sig{color:var(--ink)} .card .sig b{color:var(--coral)}
+.card .addr{font-size:.92rem}
+.card .links{margin-top:10px;display:flex;gap:14px;flex-wrap:wrap}
+.card .links a{font-size:1rem;color:var(--sea);font-weight:700;text-decoration:none;display:inline-flex;align-items:center}
+.card .links a:hover{text-decoration:underline}
+.fillin{display:inline-block;border:1.5px dashed var(--ph-line);border-radius:10px;padding:2px 12px;color:var(--muted);font-size:.92rem}
+.teacher{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;align-items:stretch}
+.teacher>img{width:188px;flex:0 0 188px;height:100%;object-fit:cover;object-position:center top}
+.teacher .body{padding:20px 22px;display:flex;flex-direction:column;justify-content:center}
+.teacher .tag{display:inline-block;align-self:flex-start;background:var(--chip);color:var(--sea-deep);border-radius:999px;padding:2px 12px;font-size:.82rem;font-weight:900;margin-bottom:10px}
+.teacher h3{margin:0 0 2px;font-size:1.35rem}
+.teacher .en{color:var(--muted);font-weight:700;margin:0 0 12px}
+.teacher p{margin:0 0 6px;color:var(--muted)}
+.teacher p:last-child{margin-bottom:0}
+.teacher p b{color:var(--ink)}
+@media (max-width:520px){.teacher>img{width:132px;flex-basis:132px}.teacher .body{padding:16px}.teacher h3{font-size:1.18rem}}
+.ref-list{max-width:820px;display:grid;gap:12px}
+.ref{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.ref h3{margin:0 0 4px;font-size:1.05rem}
+.ref p{margin:0;color:var(--muted)}
+.ref a{color:var(--sea);font-weight:700;display:inline-flex;align-items:center;word-break:break-all}
+footer{margin-top:52px;padding:24px 20px 36px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;text-align:center}
+footer .ft{font-family:"Noto Serif TC",serif;font-weight:900;color:var(--ink);font-size:1.05rem}
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.gal-grid figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.gal-grid img{width:100%;height:190px;object-fit:cover;cursor:zoom-in}
+.gal-grid img.pos-top{object-position:center 22%}
+.gal-grid img.pos-bottom{object-position:center 78%}
+.gal-grid figcaption{padding:10px 14px 12px;font-size:.92rem;color:var(--muted)}
+.gal-grid figcaption b{color:var(--ink);display:block;font-size:.98rem}
+.lightbox{position:fixed;inset:0;z-index:60;background:rgba(6,24,30,.92);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:20px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:min(1100px,100%);max-height:82vh;object-fit:contain;border-radius:10px}
+.lightbox .lb-cap{color:#eaf6f4;font-weight:700;text-align:center}
+.lightbox button{position:absolute;top:14px;right:14px;border:1.5px solid rgba(255,255,255,.6);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:8px 20px;font:inherit;font-weight:900;cursor:pointer}
+/* ---- */
+.banner{position:relative;width:min(1400px,96vw);aspect-ratio:16/9;max-height:70vh;max-height:70svh;min-height:320px;margin:22px auto;border-radius:20px;overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+.banner[hidden]{display:none}
+.banner .slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;transition:opacity .6s ease,visibility .6s}
+.banner .slide.on{opacity:1;visibility:visible}
+.banner .slide img{width:100%;height:100%;object-fit:cover}
+.banner .slide a{display:block;width:100%;height:100%;cursor:pointer}
+.banner .slide.contain{background:#bfe3f7}
+.banner .slide.contain a{display:flex;align-items:center;justify-content:center;background:#bfe3f7}
+.banner .slide.contain img{width:90%;height:92%;object-fit:contain;object-position:center}
+.banner .cap{position:absolute;left:28px;bottom:58px;max-width:min(72%,540px);background:rgba(6,38,46,.68);color:#fff;font-weight:900;font-size:clamp(1rem,2.4vw,1.35rem);line-height:1.4;padding:8px 18px;border-radius:999px}
+.banner .arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:56px;height:56px;min-height:56px;border-radius:50%;border:0;background:rgba(30,30,30,.38);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.banner .arrow:hover{background:rgba(0,0,0,.58)}
+.banner .arrow svg{width:24px;height:24px;flex:0 0 auto}
+.banner .prev{left:22px}
+.banner .next{right:22px}
+.banner .dots{position:absolute;left:50%;transform:translateX(-50%);bottom:16px;z-index:3;display:flex;gap:2px}
+.banner .dots button{width:30px;height:30px;min-height:30px;border:0;background:none;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}
+.banner .dots button::before{content:"";width:11px;height:11px;border-radius:50%;background:rgba(120,132,138,.6);border:1.5px solid rgba(255,255,255,.85);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.banner .dots button[aria-current="true"]::before{width:13px;height:13px;background:#33525c}
+@media (max-width:640px){
+  .banner{width:calc(100% - 24px);aspect-ratio:4/3;max-height:58vh;max-height:58svh;min-height:260px;margin:14px auto;border-radius:16px}
+  .banner .arrow{width:44px;height:44px;min-height:44px}
+  .banner .prev{left:10px}
+  .banner .next{right:10px}
+  .banner .cap{left:12px;bottom:54px;max-width:calc(100% - 24px);font-size:.98rem;padding:6px 14px}
+}
+@media (prefers-reduced-motion:reduce){.banner .slide{transition:none}}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  .mapbox{position:relative;top:0}
+  #map{height:380px}
+  .ph-grid,.grid2{grid-template-columns:1fr}
+  th,td{padding:10px 12px}
+  .mainnav-in{flex-wrap:wrap;padding:0;gap:0;min-height:0}
+  .mainnav .brand{min-height:54px;padding:6px 14px;font-size:1.04rem;white-space:normal}
+  .mainnav .brand svg{width:26px;height:26px}
+  .mainnav .menu{flex:1 1 100%;justify-content:flex-start;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14)}
+  .mainnav .menu button{flex:1 1 18%;min-height:50px;padding:0 2px;font-size:.98rem}
+  .filters{top:156px}
+  section.block>h3.sec{scroll-margin-top:168px}
+  .card{scroll-margin-top:268px}
+  #refs-map{scroll-margin-top:164px}
+  td.time{white-space:normal}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="mainnav" aria-label="Main site navigation">
+  <div class="mainnav-in">
+    <button type="button" class="brand" data-goto-tab="home" aria-label="Cijin · Island of Seafood Delights — back to Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5L12 3l9 8.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9.5 21v-6h5v6"/></svg><span>Cijin · Island of Seafood Delights</span></button>
+    <div class="menu" role="tablist" aria-label="Website pages">
+    <button type="button" role="tab" data-tab="home" aria-selected="true">Home</button>
+    <button type="button" role="tab" data-tab="guide" aria-selected="false">Travel Guide</button>
+    <button type="button" role="tab" data-tab="food" aria-selected="false">Food Picks</button>
+    <button type="button" role="tab" data-tab="gallery" aria-selected="false">Photo Gallery</button>
+    <button type="button" role="tab" data-tab="video" aria-selected="false">Video</button>
+    <button type="button" role="tab" data-tab="story" aria-selected="false">Interviews</button>
+    <button type="button" role="tab" data-tab="topic" aria-selected="false">Narrative</button>
+    <button type="button" role="tab" data-tab="about" aria-selected="false">About Us</button>
+    <button type="button" role="tab" data-tab="sitemap" aria-selected="false">Site Map</button>
+    <button type="button" role="tab" data-tab="refs" aria-selected="false">Bibliography</button>
+    </div>
+  </div>
+</nav>
+
+<section class="banner" id="homeBanner" aria-roledescription="carousel" aria-label="Cijin banner carousel">
+  <figure class="slide contain on">
+    <a href="http://globalschoolnet.org/gsncf/" target="_blank" rel="noopener noreferrer" aria-label="Go to the official International CyberFair website (opens in a new tab)">
+      <img src="assets/eb0152b77477.png" alt="International CyberFair 2027 banner and portraits of students from various countries">
+      <figcaption class="cap">International CyberFair</figcaption>
+    </a>
+  </figure>
+  <figure class="slide" aria-hidden="true">
+    <img src="assets/af6ac91f5793.webp" alt="A table of Cijin seafood stir-fry on a red table: stir-fried clams, steamed fresh fish, three-cup squid, and fried balls">
+    <figcaption class="cap">Cijin seafood stir-fry</figcaption>
+  </figure>
+  <figure class="slide" aria-hidden="true">
+    <img src="assets/abbe1b720f11.jpg" alt="Kaohsiung Harbor and the downtown skyline seen from Cijin">
+    <figcaption class="cap">Kaohsiung Harbor seen from Cijin</figcaption>
+  </figure>
+  <figure class="slide" aria-hidden="true">
+    <img src="assets/e4ae8d12cab3.jpg" alt="Labor Women's Memorial Park scenery">
+    <figcaption class="cap">Labor Women's Memorial Park</figcaption>
+  </figure>
+  <figure class="slide" aria-hidden="true">
+    <img src="assets/5716aa8c8c85.jpg" alt="Exterior of the Cijin Shell Museum">
+    <figcaption class="cap">Cijin Shell Museum</figcaption>
+  </figure>
+  <figure class="slide" aria-hidden="true">
+    <img src="assets/60799d6d835e.jpg" alt="Qihou Fort historic site and harbor scenery">
+    <figcaption class="cap">Qihou Fort</figcaption>
+  </figure>
+  <button type="button" class="arrow prev" aria-label="Previous banner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" class="arrow next" aria-label="Next banner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="dots" role="group" aria-label="Choose banner">
+    <button type="button" aria-label="Banner 1: International CyberFair" aria-current="true"></button>
+    <button type="button" aria-label="Banner 2: Cijin seafood stir-fry" aria-current="false"></button>
+    <button type="button" aria-label="Banner 3: Kaohsiung Harbor seen from Cijin" aria-current="false"></button>
+    <button type="button" aria-label="Banner 4: Labor Women's Memorial Park" aria-current="false"></button>
+    <button type="button" aria-label="Banner 5: Cijin Shell Museum" aria-current="false"></button>
+    <button type="button" aria-label="Banner 6: Qihou Fort" aria-current="false"></button>
+  </div>
+</section>
+<header class="hero" id="homeHero">
+  <img class="hero-bg" src="assets/1c0a575c4935.jpg" alt="Kaohsiung Harbor and the downtown skyline seen from Cijin">
+  <svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0,55 C180,20 360,90 540,55 C720,20 900,90 1080,55 C1260,20 1380,80 1440,55 L1440,90 L0,90 Z" fill="#ffffff"/></svg>
+  <div class="hero-in">
+    <h1>Cijin · Island of Seafood Delights</h1>
+    <p class="subtitle">Take the ferry across the harbor, eat your way down Old Street, see the lighthouse, and chase the sunset — a Cijin travel guide</p>
+    <p class="intro">Cijin is a long, narrow sandbar island off Kaohsiung Harbor: on one side, the lively bustle of the fishing port and Old Street; on the other, beaches, a lighthouse, and sunsets. Building on the fieldwork and interviews of the 2027 entry team, we have organized the sights, transport, and itineraries into a travel guide, with separate “Food Picks” and “Video” pages, so you can get to know this little island slowly over half a day to a full day.</p>
+  </div>
+</header>
+
+<main class="wrap">
+<!-- ================= Home ================= -->
+<section class="panel" id="panel-home" role="tabpanel">
+  <h2>Getting to Know Cijin</h2>
+  <p class="lead">A five-to-ten-minute ferry ride from Gushan takes you to a world with a different rhythm — this is where Kaohsiung feels closest to the sea.</p>
+  <div class="prose">
+    <p>Cijin lies southwest of Kaohsiung City. It is a long, narrow <b>sandbar island</b>, facing Kaohsiung Harbor to the east and the Taiwan Strait to the west. The island's northern end, once called “Qihou,” was a fishing settlement and coastal defense stronghold as early as the Qing dynasty: <b>Cijin Tianhou Temple</b> watches over those who put out to sea, while <b>Qihou Fort</b> and <b>Kaohsiung Lighthouse</b> guard the harbor entrance. Even today, Miaojian Road Old Street is lined with seafood restaurants and snack stalls, and the air mixes sea breeze with the aroma of grilled squid.</p>
+    <p>Heading south, the scenery slowly changes: the long beach of <b>Cijin Beach</b>, the reflecting pool of the <b>Rainbow Church</b>, the ocean collection of the <b>Shell Museum</b>, and on to the <b>Windmill Park</b> in Zhongzhou and the seafood stir-fry locals love most. Lively in the north, leisurely in the south — one Cijin Road strings together the island's two personalities, and that is exactly what makes Cijin so charming.</p>
+  </div>
+  <div class="ph-grid">
+    <figure class="photo"><img src="assets/ce33a1003eb7.jpg" alt="Front of the red-brick Cijin Ferry Station building"><figcaption>Cijin Ferry Station: the red-brick station is the first landmark as you arrive on the island (photographed by our team)</figcaption></figure>
+    <figure class="photo"><img src="assets/e0a69faa9fd1.jpg" alt="Crowds and seafood restaurant signs on Cijin Old Street"><figcaption>Miaojian Road Old Street: the lively street scene of seafood restaurants and snack stalls (photographed on site by the 2027 entry team)</figcaption></figure>
+  </div>
+
+  <section class="block">
+    <h3 class="sec">Why did we choose “Cijin” as our theme?</h3>
+    <p class="sub">So close to the city, yet like another world — we want to introduce this little island to more people.</p>
+    <div class="grid3">
+      <div class="info"><span class="tag">Reason 1</span><h3>The closest “island trip” to us</h3><p>No flights, no long journeys — the MRT plus a ferry gets you there. For students and first-time independent travelers, Cijin is the easiest place to get close to and the best place to practice planning an itinerary.</p></div>
+      <div class="info"><span class="tag">Reason 2</span><h3>One island holding history and daily life</h3><p>The faith of Tianhou Temple, the coastal-defense memories of the fort and lighthouse, the daily life of the fishing port, the food of Old Street — Cijin is not just a tourist spot but a living island that still breathes, and it deserves to be recorded well.</p></div>
+      <div class="info"><span class="tag">Reason 3</span><h3>The information is scattered; we organized it</h3><p>Information on sights, food, transport, and itineraries is scattered across many websites, and first-time visitors often don't know how to string it together. We organized the fieldwork results of past teams, marked each place on a map, and made a travel guide you can follow step by step.</p></div>
+    </div>
+  </section>
+
+
+</section>
+
+<!-- ================= Site Map ================= -->
+<section class="panel" id="panel-sitemap" role="tabpanel" hidden>
+  <h2>Site Map</h2>
+  <p class="lead">From getting to know Cijin to actually setting out. Click a card below to visit each section.</p>
+  <div class="navcards">
+      <button type="button" class="navcard" data-goto-tab="guide"><img src="assets/60799d6d835e.jpg" alt="Qihou Fort historic site and harbor scenery" loading="lazy"><span class="body"><h3>Travel Guide</h3><p>History and culture, popular sights, transport, and half-day / full-day itineraries — read this before you go.</p><span class="go">Start the guide →</span></span></button>
+      <button type="button" class="navcard" data-goto-tab="food"><img src="assets/af6ac91f5793.webp" alt="A table of Cijin seafood stir-fry" loading="lazy"><span class="body"><h3>Food Picks</h3><p>From Old Street coin-priced snacks to Zhongzhou seafood stir-fry, the taste of Cijin is “fresh.”</p><span class="go">See food picks →</span></span></button>
+      <button type="button" class="navcard" data-goto-tab="gallery"><img src="assets/86ab30002860.jpg" alt="Cijin Tianhou Temple courtyard and archway" loading="lazy"><span class="body"><h3>Photo Gallery</h3><p>95 photos of Cijin taken by our team during fieldwork: Tianhou Temple, Qihou Fort, Cijin Lighthouse, the War and Peace Memorial Park, Cijin Avenue, the ferry, and the coast.</p><span class="go">See photos →</span></span></button>
+      <button type="button" class="navcard" data-goto-tab="video"><img src="assets/a7da4a55468a.jpg" alt="A scene from the Cijin introduction video" loading="lazy"><span class="body"><h3>Video</h3><p>A roughly 2-minute video introducing Cijin — a quick way to get to know this island of seafood delights.</p><span class="go">Play the video →</span></span></button>
+      <button type="button" class="navcard" data-goto-tab="story"><img class="pos-people" src="assets/cadca98d305e.jpg" alt="Resident interview: Mr. Chen and Mr. Cai in a group photo with students" loading="lazy"><span class="body"><h3>Interviews</h3><p>Cijin through the eyes of local residents, a fish vendor, and a city councilor — hear the life and hopes of this little island.</p><span class="go">Hear their stories →</span></span></button>
+      <button type="button" class="navcard" data-goto-tab="topic"><img class="pos-people" src="assets/090d649bbdcf.jpg" alt="Team members in a group photo before the project display board" loading="lazy"><span class="body"><h3>Narrative</h3><p>Project summary and research motivation, project narrative, how we made it, difficulties encountered and overcome, and team contributions.</p><span class="go">See the project →</span></span></button>
+      <button type="button" class="navcard" data-goto-tab="about"><img class="pos-people" src="assets/4bccbd476295.jpg" alt="Guiding teachers and team students in a group photo" loading="lazy"><span class="body"><h3>About Us</h3><p>The production team, division of labor, and reflections on this project — meet the students behind it.</p><span class="go">Meet the team →</span></span></button>
+      <button type="button" class="navcard" data-goto-tab="refs"><img src="assets/d55f78e6c050.jpg" alt="Boats docked by Cijin Harbor and shoreline buildings" loading="lazy"><span class="body"><h3>Bibliography</h3><p>The sources we verified and cited, so every piece of information has an origin; the map list is also on this page.</p><span class="go">View sources →</span></span></button>
+      <button type="button" class="navcard" data-goto-tab="refs" data-goto-anchor="refs-map"><img class="pos-map" src="assets/c75cf2526812.png" alt="Map of Cijin sight and food locations with markers" loading="lazy"><span class="body"><h3>Map List</h3><p>21 sights, food spots, and transport points marked on one map, at the bottom of the “Bibliography” page — click the list to check locations.</p><span class="go">Open the map →</span></span></button>
+    </div>
+</section>
+
+<!-- ================= Travel Guide ================= -->
+<section class="panel" id="panel-guide" role="tabpanel" hidden>
+  <h2>Travel Guide</h2>
+  <p class="lead">Sights, transport, and itineraries organized in one place; for food, see the “Food Picks” page. Every card can jump to the “Map List” at the bottom of the “Bibliography” page to check its location; photos were taken on site by our team and the 2027 entry team.</p>
+  <nav class="subnav" aria-label="Travel Guide subsections">
+    <a href="#guide-history">🏛️ History & Culture</a>
+    <a href="#guide-spots">🏖️ Popular Sights</a>
+    <a href="#guide-transport">⛴️ Getting There</a>
+    <a href="#guide-itinerary">🗓️ Itinerary Ideas</a>
+  </nav>
+
+  <section class="block" id="guide-history">
+    <h3 class="sec">History & Culture</h3>
+    <p class="sub">Cijin is one of the earliest developed places in Kaohsiung: Tianhou Temple watches over the fishermen, the fort and lighthouse guard the harbor, Qihou Church and Minmin Temple bear witness to diverse faiths, and the Labor Women's Memorial Park records a chapter of labor history. The star ratings show our team's recommendation level, and suggested stay times help with planning; photos were taken on site by our team.</p>
+    <div class="guide-grid" id="historyGrid"></div>
+    <div class="ph-grid">
+      <figure class="photo"><img src="assets/027a2d454e26.jpg" alt="Main hall shrine of Cijin Tianhou Temple" loading="lazy"><figcaption>Tianhou Temple main hall: the Mazu shrine and exquisite wood carvings (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img src="assets/e18a74538677.jpg" alt="Murals inside Cijin Tianhou Temple" loading="lazy"><figcaption>Murals inside the hall: the temple paintings are well preserved and worth a slow look (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img src="assets/63b66eb6630c.jpg" alt="“Fortune, Children, and Longevity” relief at Cijin Tianhou Temple" loading="lazy"><figcaption>“Fortune, Children, and Longevity” relief: cochin pottery craftsmanship on the wall (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img src="assets/97567cb72651.jpg" alt="Wishing pond and Mazu statue at Cijin Tianhou Temple" loading="lazy"><figcaption>The wishing pond and Mazu statue in the temple courtyard (photographed by our team)</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="block" id="guide-spots">
+    <h3 class="sec">Popular Sights</h3>
+    <p class="sub">Following the coast south: the beach, Rainbow Church, Shell Museum, and Windmill Park are perfect for a slow bike ride while waiting for sunset. By the coast there is also the large shell installation “Sea Pearl,” a popular photo landmark; riding along the Cijin Wind-Riding Avenue, signposts link the Shell Museum, the beach, and the Starlight Tunnel, and the colorful facade of the Cijin Dao Hotel is another eye-catching landmark along the avenue.</p>
+    <div class="guide-grid" id="spotGrid"></div>
+    <div class="ph-grid">
+      <figure class="photo"><img src="assets/ae680f435235.jpg" alt="Sea Pearl large shell installation art" loading="lazy"><figcaption>Sea Pearl: a shell installation beside the Coastal Park — stand inside and listen to the sound of the sea (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img src="assets/4663cd05f103.jpg" alt="Old Street tricycle driver"><figcaption>Old Street tricycle: Cijin's distinctive human-powered sightseeing vehicle, a nice way to tour Old Street slowly</figcaption></figure>
+      <figure class="photo"><img style="object-position:center 28%" src="assets/9647fa8e3607.jpg" alt="Wooden signpost on the Cijin Wind-Riding Avenue, pointing to the Shell Museum, the beach, and the Starlight Tunnel" loading="lazy"><figcaption>Wind-Riding Avenue signpost: wooden signs point to the Shell Museum, the beach, and the Starlight Tunnel — just follow them by bike (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img src="assets/2eb7f2c715de.jpg" alt="Cijin Dao Hotel's colorful facade and curved glass curtain wall, a row of palm trees in front" loading="lazy"><figcaption>Cijin Dao Hotel: colorful facade and curved glass curtain wall, with palm trees lined up in front — an eye-catching landmark beside Cijin Avenue (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img src="assets/7236e7ac4c2c.jpg" alt="Kaohsiung mosaic landmark at the Cijin Shell Museum, surrounded by red poinsettias" loading="lazy"><figcaption>Shell Museum landmark: a mosaic “Kaohsiung” with shell patterns, surrounded by red flowers (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img src="assets/5b3c5c32b9da.jpg" alt="Swordfish sculpture in the Coastal Park, two silver swordfish leaping over a wave-shaped base" loading="lazy"><figcaption>Swordfish sculpture: two silver swordfish leaping over a wave-shaped base, blue mosaic like ocean waves (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img style="object-position:center 68%" src="assets/5157cb44cd5e.jpg" alt="Overlooking the Cijin settlement, Kaohsiung Harbor, and the downtown skyline across the water from Qihou Mountain" loading="lazy"><figcaption>Overlooking Kaohsiung Harbor from Qihou Mountain: settlement rooftops, harbor vessels, and downtown high-rises all in one view (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img src="assets/d3a02483abc1.jpg" alt="Sunset at Cijin Beach, the sun sinking into the sea beside Qihou Mountain, distant ships in a line" loading="lazy"><figcaption>Beach sunset: waiting for the sunset on the sand in the evening, ships lined up on the distant sea (photographed by our team)</figcaption></figure>
+    </div>
+  </section>
+
+
+  <section class="block" id="guide-transport">
+    <h3 class="sec">Getting There</h3>
+    <p class="sub">Cijin is a long, narrow sandbar island: the northern end is reached by ferry, the southern end by the cross-harbor tunnel, and Cijin 1st, 2nd, and 3rd Roads link the island together. For a first visit, arriving by ferry has the most ceremony.</p>
+    <div class="grid3">
+      <div class="info"><span class="tag">Most recommended</span><h3>⛴️ Ferry</h3><p>Walk from MRT Sizihwan Station to <b>Gushan Ferry Station</b>, then ride about 5–10 minutes to <b>Cijin Ferry Station</b>. A few minutes' walk after landing brings you to Old Street and Tianhou Temple. Scooters and bicycles can board too — this is the islanders' everyday transport.</p><p>On holiday evenings the return trip often has long queues; allow extra waiting time, or take a bus through the tunnel to leave the island instead.</p></div>
+      <div class="info"><span class="tag">Getting around the island</span><h3>🚌 Bus + rentals</h3><p>Bus routes such as Red 9 link the ferry station, Coastal Park, and the Zhongzhou area, but intervals are long — check the timetable before setting out.</p><p>Renting a <b>bicycle / electric scooter</b> on the island is the freest option: northern sights are within walking distance, and for heading south to Rainbow Church and Windmill Park, cycling is just right.</p></div>
+      <div class="info"><span class="tag">Driving</span><h3>🚗 Cross-harbor tunnel</h3><p>Drive through the <b>Kaohsiung Harbor Cross-Harbor Tunnel</b> straight to Cijin's southern end — good for heading directly to Windmill Park and Zhongzhou food, or traveling with elders and children.</p><p>Parking near Old Street is hard to find on holidays; park around the Coastal Park instead, then walk or cycle north.</p></div>
+    </div>
+
+    <div class="grid3" style="margin-top:16px">
+      <figure class="photo"><img src="assets/4c7093027bcc.jpg" alt="Red-brick Cijin Ferry Station building and boarding area" loading="lazy"><figcaption>Cijin Ferry Station and the scooter boarding area (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img src="assets/f28635a59c6a.jpg" alt="The ferry Qifu No. 1 docked at the pier" loading="lazy"><figcaption>The ferry “Qifu No. 1”: scooters and passengers cross the harbor on the same boat (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img style="object-position:center 40%" src="assets/f79e6bf25cef.jpg" alt="Standing on the ferry pier boardwalk, the docked ferry behind" loading="lazy"><figcaption>Ferry pier: after landing, walk along the boardwalk and in a few minutes you reach Old Street and Tianhou Temple (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img src="assets/48c2af11e6ff.jpg" alt="Gushan Ferry Station Hamasen sign and boarding entrance" loading="lazy"><figcaption>Gushan Ferry Station (Hamasen): the departure point on the city side, a walk from MRT Sizihwan Station (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img src="assets/28f65f865d4b.jpg" alt="A colorfully painted ferry sailing in Kaohsiung Harbor, Qihou Mountain and the lighthouse behind" loading="lazy"><figcaption>Ferries passing each other: meeting another ferry mid-crossing, with Qihou Mountain behind (photographed by our team)</figcaption></figure>
+    </div>
+    <h3 class="sec" style="margin-top:30px;font-size:1.25rem">Fares & Schedules at a Glance</h3>
+    <p class="sub">Below is a conceptual summary of how fares work. For actual amounts and schedules, please follow the latest announcements from the Kaohsiung City Shipping Company and bus operators, and check again before you set out.</p>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th style="width:22%">Item</th><th>How it's charged</th><th style="width:34%">Tips</th></tr></thead>
+      <tbody>
+        <tr><td><b>Ferry passenger ticket</b></td><td>Full fare and concession fares by status (students, seniors, children, etc.); electronic fare cards can be tapped to board, no need to queue for tickets.</td><td class="note">Top up your iPASS / EasyCard beforehand for a smoother entry.</td></tr>
+        <tr><td><b>Scooter / bicycle on board</b></td><td>Vehicles are charged separately, plus a passenger ticket for the rider; park as directed by staff after boarding.</td><td class="note">Vehicle queues are longer at peak hours; if you're in a hurry, walk onto the island and rent a bike instead.</td></tr>
+        <tr><td><b>Ferry schedule</b></td><td>Frequent sailings in both directions during the day; intervals lengthen in the early morning and late night — be sure to check the last ferry time.</td><td class="note">After watching the sunset, don't linger too late; miss the last ferry and you'll have to leave via the tunnel.</td></tr>
+        <tr><td><b>Island buses</b></td><td>Charged by distance or a flat section fare; electronic fare cards offer transfer discounts.</td><td class="note">Intervals are long — check the timetable before planning a southern trip.</td></tr>
+        <tr><td><b>Bicycle / e-scooter rental</b></td><td>Priced by the hour or half-day / full-day; e-scooters require leaving an ID document; agree on the return time clearly.</td><td class="note">Check the brakes and battery, and photograph the vehicle's condition before setting out.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="block" id="guide-itinerary">
+    <h3 class="sec">Itinerary Ideas</h3>
+    <p class="sub">Two ways to play: the half-day trip covers the classic northern end, while the full-day trip takes in the southern coast and Zhongzhou food as well. Times are a suggested pace — adjust to your stamina and appetite.</p>
+
+    <h3 style="font-size:1.2rem;margin:0 0 10px">🌤️ Half-Day Trip (about 4–5 hours) — First Time in Cijin</h3>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th style="width:18%">Time</th><th style="width:30%">Place</th><th>What to do</th></tr></thead>
+      <tbody>
+        <tr><td class="time">10:00</td><td><b>Gushan Ferry Station → Cijin Ferry Station</b></td><td>Take the ferry across the harbor and watch Kaohsiung Harbor and the big ships coming and going from on board.<div class="note">Transport: walk from MRT Sizihwan Station to Gushan Ferry Station</div></td></tr>
+        <tr><td class="time">10:30</td><td><b>Cijin Old Street + Tianhou Temple</b></td><td>Eat as you walk — grilled squid and white sugar rice cake with handmade soda; then visit Tianhou Temple to pray and admire the temple architecture.</td></tr>
+        <tr><td class="time">12:00</td><td><b>Old Street seafood lunch</b></td><td>Have stir-fry at Yajiao Live Seafood or another shop on Seafood Street; confirm the market price before ordering.</td></tr>
+        <tr><td class="time">13:30</td><td><b>Kaohsiung Lighthouse + Qihou Fort</b></td><td>Climb Qihou Mountain to overlook Kaohsiung Harbor and the Cijin settlement — two historic sites in one walk.</td></tr>
+        <tr><td class="time">14:30</td><td><b>Star Tunnel + Cijin Beach</b></td><td>Walk through the tunnel to see waves on the rocky shore, then paddle at the beach and feel the sea breeze.</td></tr>
+        <tr><td class="time">15:30</td><td><b>Sweet potato cakes to finish → ferry back</b></td><td>Eat Peng Sao's sweet potato cakes, sold from the afternoon, while they're hot, and head back to Gushan before the evening queues.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 style="font-size:1.2rem;margin:28px 0 10px">🌅 Full-Day Trip (about 8 hours) — Into the South, Chasing the Sunset</h3>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th style="width:18%">Time</th><th style="width:30%">Place</th><th>What to do</th></tr></thead>
+      <tbody>
+        <tr><td class="time">09:30</td><td><b>Ferry to the island, rent a bike</b></td><td>Rent a bicycle or e-scooter right after landing — it will carry you all day.</td></tr>
+        <tr><td class="time">10:00</td><td><b>Old Street + Tianhou Temple</b></td><td>Fewer crowds in the morning; stroll slowly and snack slowly.</td></tr>
+        <tr><td class="time">11:00</td><td><b>Lighthouse, Fort, Star Tunnel</b></td><td>Climb the hill before noon to avoid the midday sun.</td></tr>
+        <tr><td class="time">12:30</td><td><b>Ride to Zhongzhou: Wansan Snack Shop</b></td><td>Follow Cijin Road south for the locals' favorite seafood stir-fry at lunch — generous portions, great for sharing.</td></tr>
+        <tr><td class="time">14:00</td><td><b>Windmill Park + War and Peace Memorial Park</b></td><td>Zone out on the grassy windmill field, then enter the theme hall to learn the stories of Taiwanese veterans.</td></tr>
+        <tr><td class="time">15:30</td><td><b>Shell Museum + Douliu Ice City</b></td><td>See the shell collection indoors to escape the heat, and stop for black tea ice cream on the way back.</td></tr>
+        <tr><td class="time">17:00</td><td><b>Sunset at Rainbow Church</b></td><td>The sunset reflected in the pool is the most beautiful moment of the day — leave time for photos.</td></tr>
+        <tr><td class="time">18:00</td><td><b>Beach stroll → return bike, ferry back</b></td><td>After an evening stroll on the beach, return the bike and take the ferry home watching the harbor night view.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="notebox"><p>⚠️ Notes: At the beach, swim only in the open water area during lifeguard hours; the rocky shore outside the Star Tunnel is slippery — keep away when waves are big. The Shell Museum and theme hall are often closed on Mondays. In summer, protect against sun and stay hydrated; in the evening the sea breeze turns cool, so bring a light jacket.</p></div>
+  </section>
+</section>
+
+<!-- ================= Food Picks ================= -->
+<section class="panel" id="panel-food" role="tabpanel" hidden>
+  <h2>Food Picks</h2>
+
+  <p class="lead">From Old Street coin-priced snacks to Zhongzhou seafood stir-fry, the taste of Cijin is “fresh.” Popular stalls have long queues on holidays — take a number first, then stroll Old Street; every card can jump to the “Map List” at the bottom of the “Bibliography” page to check its location.</p>
+  <div class="guide-grid" id="foodGrid"></div>
+  <div class="guide-grid" id="foodExtra" style="margin-top:16px">
+    <article class="gcard"><img src="assets/6b2a61e83a55.jpg" alt="Freshly fried swordfish paste stall"><div class="body"><h3>Swordfish Paste (fish paste products)</h3><div class="meta">Old Street snack stalls</div><p>Fish paste mixed with egg and fried fresh — crispy outside, tender inside, a famous Old Street queue-worthy treat; there are also fried squid balls and shrimp rolls, seasoned to taste with pepper and chili powder.</p><div class="foot"><span class="stars">★★★★☆</span></div></div></article>
+    <article class="gcard"><img src="assets/6d7c1a7bbe23.jpg" alt="Sugarcane juice stall"><div class="body"><h3>Sugarcane Juice</h3><div class="meta">Old Street drink stalls</div><p>Kaohsiung rose on the sugar industry in its early days, and Old Street's freshly pressed sugarcane juice is sweet and thirst-quenching — a cup while strolling is just right.</p><div class="foot"><span class="stars">★★★★☆</span></div></div></article>
+  </div>
+  <section class="block food-story">
+    <h3 class="sec">Seafood Restaurants</h3>
+    <p>Stepping out of the ferry station, you'll find Cijin's seafood restaurants in its most prosperous area. Besides all kinds of marine craft souvenirs, the fresh seafood restaurants here are lined with signboards: tank after tank of fresh fish at the door, baskets of lively shrimp, crabs said to be great tonics, and the Three Treasures of Cijin — crab, small squid, and mullet roe. Here, “cheap, fresh, and good service” is the hallmark of the seafood restaurants, and the variety is sure to satisfy any gourmet. Coming to Cijin, besides enjoying its distinctive old-time charm, be sure to taste the flavorful seafood full of Cijin character — it will surely delight your palate!</p>
+    <figure class="photo-wide"><img src="assets/2b285b44fcb0.jpg" alt="A stall full of fresh fish and seafood at the entrance of a Cijin seafood restaurant, customers picking in front of the stall" loading="lazy"><figcaption>Fresh and affordable seafood</figcaption></figure>
+    <figure class="photo-wide match-seafood"><img src="assets/9cb16e4d57ec.jpg" alt="Three people having lunch at Waner Snack Shop, the red table full of seafood dishes and white rice" loading="lazy"><figcaption>Waner Snack Shop (lunch)</figcaption></figure>
+    <figure class="photo-wide"><img src="assets/4fac34bc6452.jpg" alt="A Cijin seafood restaurant storefront, a “Cijin Seafood Restaurant” sign banner hanging at the seafood stall entrance" loading="lazy"><figcaption>Cijin seafood restaurants</figcaption></figure>
+  </section>
+  <section class="block food-story">
+    <h3 class="sec">Grilled & Fried Squid</h3>
+    <p>There are two ways squid is eaten in Cijin: grilled squid and fried squid. Usually the whole squid is used, or both sides are cut into strips; generally they are palm-sized small squid, placed on a grill with chili and other seasonings, then grilled or deep-fried, and the cooked squid is skewered — one squid per skewer. There are many grilled-and-fried squid shops, but each is a little different: the size, the price, and the owner's grilling method all vary. Prices come in three kinds: one squid for NT$50, two for NT$50, and three for NT$100. Grilling or frying doesn't take long, so the squid stays chewy and fragrant, and tastes sweet — quite delicious.</p>
+    <figure class="photo-wide"><img src="assets/36b438c123f7.jpg" alt="A grilled squid stall, the sign reading “Fresh squid grilled to order,” customers waiting in front of the stall" loading="lazy"><figcaption>Freshly grilled squid</figcaption></figure>
+    <figure class="photo-wide"><img src="assets/e192b6655012.jpg" alt="Yuanpin Fried Squid stall, whole fried squid skewers standing in rows on display" loading="lazy"><figcaption>Fried squid</figcaption></figure>
+  </section>
+  <section class="block food-story">
+    <h3 class="sec">Swordfish Tempura (Hei Lun)</h3>
+    <p>Cijin's seafood is famously renowned, and besides seafood, another must-mention specialty is swordfish tempura: made from fresh fish paste beaten smooth, with a quarter of a boiled egg inside, giving a soft, tender texture, finished with yellow mustard, Thai sweet chili sauce, pepper, or other seasonings.</p>
+    <figure class="photo-wide"><img src="assets/34ecdef11d52.jpg" alt="A swordfish tempura stall, swordfish tempura with boiled egg frying in a large oil pot, fish paste and cut eggs beside it" loading="lazy"><figcaption>Swordfish tempura being deep-fried</figcaption></figure>
+    <figure class="photo-wide"><img src="assets/71c8e1c0c4bc.jpg" alt="Visitors queuing to buy at a swordfish tempura stall, the stall sign reading “Swordfish Tempura”" loading="lazy"><figcaption>Visitors queuing to buy swordfish tempura</figcaption></figure>
+  </section>
+  <section class="block food-story">
+    <h3 class="sec">Taihe Genki Ice Shop</h3>
+    <p>Coming to Cijin in summer, you must have a bowl of shaved ice. This very retro-style shop is at the entrance of Cijin Tianhou Temple. We shared fun things about Cijin with the staff here and felt very happy. The service is warm and enthusiastic, warming our stomachs and hearts in the cold winter. Friends visiting the Cijin temple entrance, don't forget to try their winter hot items: longan and red date tea, red bean and purple rice porridge, red bean tangyuan… all-natural foods, authentic ingredients, a beautiful environment, friendly shopkeepers, and delicious ice! Highly recommended when you come to Cijin.</p>
+    <figure class="photo-wide"><img src="assets/c4fc793bc533.jpg" alt="Taihe Genki Ice Shop storefront, the sign reading “Taihe Genki,” a strawberry ice signboard at the door, students sitting outside" loading="lazy"><figcaption>Taihe Genki</figcaption></figure>
+    <figure class="photo-wide"><img src="assets/d1a8e7a06a5a.jpg" alt="Inside Taihe Genki Ice Shop, a glass ice cabinet with various toppings, an ice menu hanging on the wall" loading="lazy"><figcaption>A Japanese-style building feel</figcaption></figure>
+  </section>
+  <section class="block food-story">
+    <h3 class="sec">Sugarcane Ice</h3>
+    <p>After eating so many things in Cijin, this food paradise, your mouth will surely be dry. At that point, drinking the popular “sugarcane iced tea” on Miaojian Street is just right. This sugarcane drink stall uses sugarcane sorbet to bring out the sweetness of sugarcane fully: the frozen pure sugarcane juice does not solidify completely but takes a crystalline form, tasting sweet and light without being cloying — perfect for relieving the dry tongue after seafood and fried foods. No ice or sugar needs to be added; just add tea and enjoy, perfectly harmonizing the refreshing sweetness and fragrance of sugarcane and tea!!</p>
+    <figure class="photo-wide"><img src="assets/0588537bf924.jpg" alt="A sugarcane ice stall, the green sign reading “Sugarcane Ice,” a blue basket of sugarcane bagasse in front of the stall" loading="lazy"><figcaption>Sugarcane iced tea</figcaption></figure>
+  </section>
+  <section class="block food-story">
+    <h3 class="sec">Burning Wine Snails (Shaojiu Luo)</h3>
+    <p>Speaking of snacks in Cijin, we recommend shaojiu luo (snails in wine sauce). They were originally a drinking snack for adults by the seaport and a treat for children. Why are they called “burning wine snails”? In the past, people along the coast lived in poverty; when going out to sea to fish in bitterly cold weather, they usually drank wine to warm up. With scarce supplies and few dishes to go with the wine, they made a habit of cooking “luo-a” (small snails) as an accompaniment — hence the name. In childhood, shaojiu luo was a very common snack. Going with Grandpa to watch outdoor opera, there would always be a shaojiu luo vendor beside him: behind a big, sturdy bicycle sat a bamboo basket full of soy-sauce-and-garlic aroma, covered with a white cotton cloth, and under the cloth were the mouth-watering, spicy-fragrant shaojiu luo. Grandpa knew that “adults watch the top of the stage, children watch the foot of the stage,” and as children we of course wanted a small bag of those delicious snails to suck on! That stir-fried flavor is simply irresistible. A-Zi Seasoned Seafood aims to carry on this timeless delicacy.</p>
+    <figure class="photo-wide"><img src="assets/f7900307cb45.jpg" alt="A shaojiu luo vendor, basins of snails in a glass cabinet labeled by spiciness — extra hot, medium hot, mild, slightly spicy, not spicy — the cart reading “Shaojiu Luo”" loading="lazy"><figcaption>A vendor selling shaojiu luo</figcaption></figure>
+    <figure class="photo-wide match-above"><img src="assets/843a3477f66f.jpg" alt="Close-up of shaojiu luo piled into a small mountain on a red plate, with chili and basil" loading="lazy"><figcaption>Burning Wine Snails (Shaojiu Luo)</figcaption></figure>
+  </section>
+  <section class="block food-story">
+    <h3 class="sec">Dried Goods Market</h3>
+    <p>In Cijin, seafood is of course the main specialty, so seafood restaurants are everywhere — one every three steps. But Cijin doesn't only have seafood restaurants; basically everything in Cijin is inseparable from seafood: handicraft shops along the road, grilled squid, mullet roe, and the “Dried Goods Street” known only to insiders. Across from the beach park, what looks like some seafood restaurants and small stalls actually holds a lot inside — it is “Dried Goods Street,” where the dried goods sold fall mainly into three kinds: fish floss, shredded squid, and pickled fish.</p>
+    <figure class="photo-wide"><img src="assets/981b77e4ef2e.jpg" alt="A dried goods market shop, the stall piled with dried fish, shredded squid, and other dried goods, the sign reading “Mingcheng”" loading="lazy"><figcaption>Shops in the dried goods market</figcaption></figure>
+    <figure class="photo-wide"><img src="assets/2477375d0cd9.jpg" alt="Dried goods market shop “Jinpai A-Mei,” the stall hung full of shredded squid and other dried goods, priced at NT$50" loading="lazy"><figcaption>Shops in the dried goods market</figcaption></figure>
+  </section>
+  <div class="notebox"><p>💡 Ordering tip: Seafood restaurants mostly charge market prices — confirm the price and portion before ordering; stalls such as the sweet potato cake stall mostly open in the afternoon, and business hours and regular holidays follow each shop's announcements.</p></div>
+</section>
+
+<!-- ================= Video ================= -->
+<section class="panel" id="panel-video" role="tabpanel" hidden>
+  <h2>Video</h2>
+  <p class="lead">Follow the video on a trip around Cijin and quickly get to know the sights and food of this island of seafood delights.</p>
+  <figure class="video-wrap">
+    <video id="introVideo" controls preload="none" playsinline poster="assets/54bb619a9442.jpg" aria-label="Cijin introduction video">
+      <source src="assets/580d5246fe1f.mp4" type="video/mp4">
+      Your browser does not support video playback. Please use another browser to watch.
+    </video>
+    <figcaption>Cijin introduction video (about 2 minutes 9 seconds) — produced by our team, introducing Cijin's sights and food specialties.</figcaption>
+  </figure>
+</section>
+
+<!-- ================= Photo Gallery ================= -->
+<section class="panel" id="panel-gallery" role="tabpanel" hidden>
+  <h2>Photo Gallery</h2>
+  <p class="lead">95 photos of Cijin taken by our team during fieldwork over the years: Tianhou Temple, Qihou Fort, Cijin Lighthouse, Star Tunnel, Cijin Beach, the southern coast, War and Peace Memorial Park, Cijin Avenue and the Cijin Dao Hotel, the ferry and fishing port, Qihou Church, and fieldwork highlights. Click a photo to enlarge it.</p>
+  <section class="block"><h3 class="sec">Cijin Tianhou Temple</h3><div class="gal-grid">
+    <figure><img src="assets/94803261ba5b.jpg" alt="Ping'an Bridge Archway" loading="lazy"><figcaption><b>Ping'an Bridge Archway</b>The Tianhou Temple archway and “Ping'an Bridge” sign, a landmark at the Old Street entrance</figcaption></figure>
+    <figure><img src="assets/f2d1312ebe95.jpg" alt="Panorama in front of Cijin Tianhou Temple" loading="lazy"><figcaption><b>In Front of Tianhou Temple</b>A panorama of the temple courtyard plaza and Sanchuan Hall, with worshippers coming and going before the temple</figcaption></figure>
+    <figure><img src="assets/2796066d87e0.jpg" alt="Archway Before the Temple" loading="lazy"><figcaption><b>Archway Before the Temple</b>The ornately carved and painted archway, with cochin pottery and cut-and-paste ceramic craft</figcaption></figure>
+    <figure><img src="assets/97567cb72651.jpg" alt="Wishing Pond" loading="lazy"><figcaption><b>Wishing Pond</b>The wishing pond and Mazu statue in the temple courtyard</figcaption></figure>
+    <figure><img src="assets/027a2d454e26.jpg" alt="Main Hall Shrine" loading="lazy"><figcaption><b>Main Hall Shrine</b>The Mazu shrine in the main hall, its wood carvings and paintings well preserved</figcaption></figure>
+    <figure><img src="assets/365f9494ddac.jpg" alt="A Corner of the Hall" loading="lazy"><figcaption><b>A Corner of the Hall</b>Shrine and murals in one frame, incense and art coexisting</figcaption></figure>
+    <figure><img src="assets/e18a74538677.jpg" alt="Murals Inside the Hall" loading="lazy"><figcaption><b>Murals Inside the Hall</b>Mural close-up: the figures' stories are lifelike</figcaption></figure>
+    <figure><img src="assets/63b66eb6630c.jpg" alt="“Fortune, Children, and Longevity” Relief" loading="lazy"><figcaption><b>“Fortune, Children, and Longevity” Relief</b>A wall relief praying for fortune, children, and longevity in full</figcaption></figure>
+  </div></section>
+  <section class="block"><h3 class="sec">Qihou Fort</h3><div class="gal-grid">
+    <figure><img src="assets/7e443dd47a19.jpg" alt="Panorama of Qihou Fort barracks and red-brick gate tower" loading="lazy"><figcaption><b>Fort Panorama</b>Barracks, red-brick gate tower, and drill ground — the full view of the Qing-dynasty coastal defense historic site</figcaption></figure>
+    <figure><img src="assets/e018c03c1396.jpg" alt="Qihou Fort barracks red doors and gray walls" loading="lazy"><figcaption><b>Fort Barracks</b>Barracks buildings with gray walls and red doors, the traces of time clearly visible</figcaption></figure>
+    <figure><img class="pos-top" src="assets/d4660f4fe16c.jpg" alt="Qihou Fort red-brick city gate and “Tiannan” lintel" loading="lazy"><figcaption><b>Red-Brick City Gate</b>The gate lintel is carved with “Tiannan” (South of Heaven), with “double happiness” brick carvings on both walls</figcaption></figure>
+    <figure><img style="object-position:center 42%" src="assets/55987c7aacd9.jpg" alt="A student standing in the Qihou Fort red-brick gate tower passage" loading="lazy"><figcaption><b>Gate Tower Passage</b>A fieldwork student standing under the red-brick gate tower, feeling the scale of the historic site</figcaption></figure>
+    <figure><img class="pos-top" src="assets/97bcb0eb605b.jpg" alt="Municipal historic site Qihou Fort information plaque" loading="lazy"><figcaption><b>Historic Site Information Plaque</b>The “Municipal Historic Site: Qihou Fort” plaque — click to read its history</figcaption></figure>
+    <figure><img src="assets/ca0616c3e3bb.jpg" alt="Overlooking the crescent-shaped coast of the beach from Qihou Fort" loading="lazy"><figcaption><b>Coast View from the Fort</b>Overlooking the crescent-shaped beach of Cijin Beach from Qihou Mountain</figcaption></figure>
+    <figure><img src="assets/dc1d57d00983.jpg" alt="Overlooking Kaohsiung Harbor and the city from Qihou Fort" loading="lazy"><figcaption><b>Kaohsiung Harbor View from the Fort</b>The harbor, settlement, and skyline across the water all in view</figcaption></figure>
+    <figure><img style="object-position:center 68%" src="assets/5157cb44cd5e.jpg" alt="Overlooking the Cijin settlement, Kaohsiung Harbor, and the downtown skyline across the water from Qihou Mountain" loading="lazy"><figcaption><b>Qihou Mountain Harbor Panorama</b>Climbing Qihou Mountain on a sunny day, the settlement, harbor, and downtown high-rises unfold in layers</figcaption></figure>
+  </div></section>
+  <section class="block"><h3 class="sec">Cijin Lighthouse</h3><div class="gal-grid">
+    <figure><img src="assets/a065565d31d2.jpg" alt="White gatepost and stone steps at the Kaohsiung Lighthouse entrance, “Kaohsiung Lighthouse” carved on the gatepost" loading="lazy"><figcaption><b>Lighthouse Entrance</b>The white gatepost is carved with “Kaohsiung Lighthouse”; stone steps lead up Qihou Mountain</figcaption></figure>
+    <figure><img src="assets/38889c2a16fa.jpg" alt="Front of the white Kaohsiung Lighthouse building, the octagonal tower and black top in the center" loading="lazy"><figcaption><b>Lighthouse Front</b>The white quarters and octagonal tower, with a “Kaohsiung Lighthouse” plaque beside the door</figcaption></figure>
+    <figure><img src="assets/92ae3968488f.jpg" alt="Looking up at Kaohsiung Lighthouse from the stone steps, neatly trimmed trees on both sides" loading="lazy"><figcaption><b>Looking Up at the Lighthouse from the Stone Steps</b>Climbing the stone steps, the white lighthouse and green trees greet visitors at the hilltop</figcaption></figure>
+    <figure><img src="assets/a75f50a18e30.jpg" alt="White single-story houses and neatly trimmed trees in the lighthouse grounds, a signal tower in the distance" loading="lazy"><figcaption><b>Lighthouse Grounds</b>White single-story houses and neat trees; the grounds are quiet with open views</figcaption></figure>
+    <figure><img src="assets/4d20fd1fca9a.jpg" alt="Lighthouse white wall and gray small gate, overlooking the Cijin settlement and Kaohsiung City outside the wall" loading="lazy"><figcaption><b>Settlement Through the White-Wall Gate</b>Standing by the lighthouse wall, the Cijin settlement and the city across the water are all in view</figcaption></figure>
+    <figure><img src="assets/10b596920c21.jpg" alt="Overlooking Kaohsiung Harbor, the Cijin settlement, and distant high-rises from Qihou Mountain" loading="lazy"><figcaption><b>Kaohsiung Harbor View from the Lighthouse</b>Harbor vessels, settlement rooftops, and downtown high-rises unfold in layers</figcaption></figure>
+    <figure><img src="assets/7795487eee20.jpg" alt="Looking from Qihou Mountain toward the breakwater reaching into the sea and the open sea" loading="lazy"><figcaption><b>Breakwater and Open Sea</b>The breakwater reaches into the Taiwan Strait, guarding vessels entering and leaving Kaohsiung Harbor</figcaption></figure>
+    <figure><img src="assets/79a25cd44bf0.jpg" alt="Looking along the lighthouse downhill trail toward the Cijin settlement, Kaohsiung Harbor, and the city across the water" loading="lazy"><figcaption><b>Settlement on the Way Down from the Lighthouse</b>Descending the trail, the rooftops of the Cijin settlement and Kaohsiung Harbor unfold before your eyes</figcaption></figure>
+  </div></section>
+  <section class="block"><h3 class="sec">Star Tunnel & Cijin Beach</h3><div class="gal-grid">
+    <figure><img src="assets/abd26515bc0f.jpg" alt="Star Tunnel entrance boardwalk" loading="lazy"><figcaption><b>Star Tunnel Entrance</b>The tunnel entrance through Qihou Mountain, a boardwalk leading to the rocky shore</figcaption></figure>
+    <figure><img src="assets/655b9c90ce7c.jpg" alt="Warm yellow lights inside the Star Tunnel" loading="lazy"><figcaption><b>Light Inside the Tunnel</b>Lights inside the tunnel reflect off the rock walls, like walking into a starry sky</figcaption></figure>
+    <figure><img src="assets/4bd2e12cef14.jpg" alt="Rocky shore and waves at the Star Tunnel exit" loading="lazy"><figcaption><b>Rocky Shore at the Exit</b>Outside the tunnel are the rocky shore and waves — keep away when waves are big</figcaption></figure>
+    <figure><img src="assets/27a22f550fca.jpg" alt="Cijin Beach sands and coconut palms" loading="lazy"><figcaption><b>Cijin Beach Sands</b>The long beach and coconut palms — Cijin's coastline</figcaption></figure>
+    <figure><img class="pos-top" src="assets/6d8c34f63b36.jpg" alt="Overlooking Cijin's crescent-shaped coastline from above" loading="lazy"><figcaption><b>Crescent Coastline</b>Overlooking the arc-shaped beach of Cijin Beach from Qihou Mountain</figcaption></figure>
+    <figure><img style="object-position:center 42%" src="assets/f2c137a4b78a.jpg" alt="Standing barefoot on the black sand beach making a victory gesture, waves and the Qihou Mountain rocky shore behind" loading="lazy"><figcaption><b>Paddling at Cijin Beach</b>Bare feet on the black sand, waves and the Qihou Mountain rocky shore right behind</figcaption></figure>
+    <figure><img style="object-position:center 38%" src="assets/87191f34e08b.jpg" alt="White waves lapping the black sand of Cijin Beach, the Qihou Mountain rocky shore in the distance" loading="lazy"><figcaption><b>Black Sand and Waves</b>Waves rolling layer upon layer onto the black beach — an everyday scene of the Cijin coast</figcaption></figure>
+    <figure><img src="assets/d3a02483abc1.jpg" alt="Sunset at Cijin Beach, the sun sinking into the sea beside Qihou Mountain, distant ships in a line" loading="lazy"><figcaption><b>Cijin Beach Sunset</b>The sun sinking into the sea beside Qihou Mountain, ships lined up in the dusk</figcaption></figure>
+  </div></section>
+  <section class="block"><h3 class="sec">Coast & the South</h3><div class="gal-grid">
+    <figure><img src="assets/30526efee2b4.jpg" alt="Labor Women's Memorial Park Entrance" loading="lazy"><figcaption><b>Labor Women's Memorial Park Entrance</b>The memorial park entrance feature beside Cijin 3rd Road</figcaption></figure>
+    <figure><img src="assets/271a64021cc3.jpg" alt="Lotus Memorial" loading="lazy"><figcaption><b>Lotus Memorial</b>The pink lotus monument commemorates the 25 women workers of the 1973 ferry disaster</figcaption></figure>
+    <figure><img src="assets/4a08841e3538.jpg" alt="Cijin Life Memorial Hall" loading="lazy"><figcaption><b>Cijin Life Memorial Hall</b>The hall's name on a red-brick wall; the park buildings have won architectural awards</figcaption></figure>
+    <figure><img src="assets/7087e41457fc.jpg" alt="Cijin Shell Museum" loading="lazy"><figcaption><b>Cijin Shell Museum</b>Coastal Park Visitor Center and Shell Museum Entrance</figcaption></figure>
+    <figure><img src="assets/7236e7ac4c2c.jpg" alt="Kaohsiung mosaic landmark at the Cijin Shell Museum, surrounded by red poinsettias" loading="lazy"><figcaption><b>Shell Museum Landmark</b>A mosaic “Kaohsiung” with shell patterns, surrounded by red flowers</figcaption></figure>
+    <figure><img src="assets/8f4eeb14f9ee.jpg" alt="Coastal Park Buildings" loading="lazy"><figcaption><b>Coastal Park Buildings</b>The park buildings and plantings beside the Shell Museum</figcaption></figure>
+    <figure><img src="assets/ae680f435235.jpg" alt="Sea Pearl" loading="lazy"><figcaption><b>Sea Pearl</b>The large shell installation by the coast — listen to the sound of the sea</figcaption></figure>
+    <figure><img src="assets/cf1717f71d5b.jpg" alt="Photo with the Sea Pearl" loading="lazy"><figcaption><b>Photo with the Sea Pearl</b>A souvenir photo in front of the Sea Pearl during fieldwork</figcaption></figure>
+    <figure><img src="assets/9aef98d3bd69.jpg" alt="Side of the Sea Pearl shell installation, golden spiral inner wall and white shell edge" loading="lazy"><figcaption><b>Sea Pearl from the Side</b>The side of the golden shell installation, its white edge curling like a wave</figcaption></figure>
+    <figure><img src="assets/ff8b8d2d222d.jpg" alt="Side of the Rainbow Church, pink and green steel structure facing the beach" loading="lazy"><figcaption><b>Rainbow Church from the Side</b>The pink-and-green steel Rainbow Church, its side facing the beach</figcaption></figure>
+    <figure><img src="assets/e1d5eb322343.jpg" alt="Colorful frame installation by the coast, colorful columns arranged into a passage, the sea behind" loading="lazy"><figcaption><b>Colorful Frame Installation</b>Colorful frame columns arranged into a passage — installation art by the coast</figcaption></figure>
+    <figure><img src="assets/2314c5516c6b.jpg" alt="Front of the Rainbow Church, the pink cross facing the sea" loading="lazy"><figcaption><b>Rainbow Church Front</b>Looking into the Rainbow Church from the front, the pink cross facing the sea</figcaption></figure>
+    <figure><img src="assets/6f8b0bf6958c.jpg" alt="Minmin Temple Mountain Gate" loading="lazy"><figcaption><b>Minmin Temple Mountain Gate</b>The yellow mountain gate enshrines Guanyin Bodhisattva as its main deity</figcaption></figure>
+    <figure><img src="assets/ce66c4189e0d.jpg" alt="Stone Carvings of the Four Heavenly Kings" loading="lazy"><figcaption><b>Stone Carvings of the Four Heavenly Kings</b>Stone carvings of the Four Heavenly Kings beside the mountain gate</figcaption></figure>
+    <figure><img src="assets/57a899cb1a70.jpg" alt="Cijin Windmill Park lawn and white windmills" loading="lazy"><figcaption><b>Windmill Park Lawn</b>The southern coastal lawn and white windmills — open and relaxing</figcaption></figure>
+    <figure><img src="assets/d798b6dece7f.jpg" alt="Seven yellow windmill towers in Windmill Park lined along the coastal plaza" loading="lazy"><figcaption><b>Seven Windmills</b>Yellow windmill towers lined along the coastal plaza, facing the sea</figcaption></figure>
+    <figure><img style="object-position:center 35%" src="assets/90f3f91a1a7e.jpg" alt="A stone tablet carved with “Windmill Park” beside the flower beds, the coast and sea behind" loading="lazy"><figcaption><b>Windmill Park Stone Tablet</b>A stone tablet carved with “Windmill Park” stands beside the flower beds, the coast behind</figcaption></figure>
+    <figure><img src="assets/1ec944844e97.jpg" alt="Yellow pillars supporting a white canopy roof, pillars neatly arranged in an array" loading="lazy"><figcaption><b>Yellow Canopy</b>Yellow pillars support a white canopy roof in neat rows — shade and rest underneath</figcaption></figure>
+    <figure><img src="assets/09ad286788bc.jpg" alt="Coastal Park plaza, palm trees, and the sea" loading="lazy"><figcaption><b>Coastal Park Plaza</b>The open plaza beside the Sea Pearl, facing the Taiwan Strait</figcaption></figure>
+    <figure><img src="assets/5c5d7e1039b7.jpg" alt="The mosaic crab installation in the coastal plaza, beach and sea behind" loading="lazy"><figcaption><b>Mosaic Crab</b>The mosaic crab installation in the coastal plaza, beach and sea behind</figcaption></figure>
+    <figure><img src="assets/688fe06c130b.jpg" alt="Coastal Park stepped plaza and palm trees" loading="lazy"><figcaption><b>Stepped Plaza</b>The stepped plaza and palm trees of the Coastal Park</figcaption></figure>
+    <figure><img src="assets/5b3c5c32b9da.jpg" alt="Swordfish sculpture in the Coastal Park, two silver swordfish leaping over a wave-shaped base" loading="lazy"><figcaption><b>Swordfish Sculpture</b>Two silver swordfish leaping over a wave-shaped base, blue mosaic like ocean waves</figcaption></figure>
+    <figure><img src="assets/3591448f4308.jpg" alt="Coconut palms stand thick by the coast, a boardwalk passing through the sand to the sea" loading="lazy"><figcaption><b>Coconut Palm Beach Boardwalk</b>Coconut palms line the beach, a boardwalk passing through their shade to the sea</figcaption></figure>
+    <figure><img src="assets/00c702d18f7e.jpg" alt="Seaside pavilion and coconut palms facing the beach and sea, ships in the distance" loading="lazy"><figcaption><b>Seaside Pavilion</b>The pavilion and coconut palms face the beach and the Taiwan Strait, ships dotting the distance</figcaption></figure>
+  </div></section>
+  <section class="block"><h3 class="sec">War and Peace Memorial Park</h3><div class="gal-grid">
+    <figure><img style="object-position:center 40%" src="assets/6440393861a2.jpg" alt="Memorial boulder carved with “War and Peace Memorial Park” and its stone base" loading="lazy"><figcaption><b>Memorial Boulder</b>A boulder carved with “War and Peace Memorial Park,” standing among stone bases and plantings</figcaption></figure>
+    <figure><img src="assets/99ad3e0da244.jpg" alt="War and Peace Memorial Park red-brick walls and grassy slopes, facing the sea on both sides" loading="lazy"><figcaption><b>Red-Brick Grassy-Slope Memorial Wall</b>A memorial space of red-brick walls and grassy slopes, facing the sea on both sides, quietly telling of war and peace</figcaption></figure>
+    <figure><img src="assets/ae688fda90c7.jpg" alt="War and Peace Memorial Park archway pavilions and path, palm trees and lawns on both sides, the coast in the distance" loading="lazy"><figcaption><b>Archway and Pavilion Path</b>Stone archways and wooden-lattice pavilions line the path; rest under the palms and watch the sea</figcaption></figure>
+    <figure><img src="assets/cbaeb75f0a72.jpg" alt="War and Peace Memorial Park elevated viewing platform and stepped seating" loading="lazy"><figcaption><b>Viewing Platform</b>An elevated steel platform and stepped seating — climb up to look over the coast and sea</figcaption></figure>
+  </div></section>
+  <section class="block"><h3 class="sec">Cijin Avenue & Cijin Dao Hotel</h3><div class="gal-grid">
+    <figure><img style="object-position:center 28%" src="assets/9647fa8e3607.jpg" alt="Wooden signpost on the Cijin Wind-Riding Avenue, pointing to the Shell Museum, the beach, and the Starlight Tunnel" loading="lazy"><figcaption><b>Wind-Riding Avenue Signpost</b>A wooden signpost pointing to the Shell Museum, the beach, and the Starlight Tunnel</figcaption></figure>
+    <figure><img src="assets/36b89948546a.jpg" alt="Cijin Avenue pedestrian walkway, street trees, and street lamps" loading="lazy"><figcaption><b>Cijin Avenue Walkway</b>A wide pedestrian walkway with street trees — comfortable for strolling and cycling</figcaption></figure>
+    <figure><img src="assets/2eb7f2c715de.jpg" alt="Cijin Dao Hotel's colorful facade and curved glass curtain wall, a row of palm trees in front" loading="lazy"><figcaption><b>Hotel Colorful Wall and Palms</b>The colorful facade extends along the avenue, palm trees lined up in front</figcaption></figure>
+    <figure><img src="assets/c77f9b7fdcf5.jpg" alt="White wavy lattice facade building and dark glass tower, a parking plaza in front" loading="lazy"><figcaption><b>Wave-Facade Building</b>A white wavy lattice facade joined to a dark glass tower, a parking plaza in front</figcaption></figure>
+  </div></section>
+  <section class="block"><h3 class="sec">Ferry & Fishing Port</h3><div class="gal-grid">
+    <figure><img src="assets/ce33a1003eb7.jpg" alt="Cijin Ferry Station" loading="lazy"><figcaption><b>Cijin Ferry Station</b>The front of the red-brick station — the first stop on the island</figcaption></figure>
+    <figure><img src="assets/4c7093027bcc.jpg" alt="Ferry Station and Boarding Area" loading="lazy"><figcaption><b>Ferry Station and Boarding Area</b>The scooter boarding area and the sign toward Pier-2</figcaption></figure>
+    <figure><img src="assets/33f79242b2c5.jpg" alt="In Front of the Ferry Station" loading="lazy"><figcaption><b>In Front of the Ferry Station</b>Taxis and crowds waiting for the ferry in front of the station</figcaption></figure>
+    <figure><img src="assets/f28635a59c6a.jpg" alt="Ferry Qifu No. 1" loading="lazy"><figcaption><b>Ferry Qifu No. 1</b>The camouflage-painted Qifu No. 1 docked at the pier</figcaption></figure>
+    <figure><img src="assets/447d9bae5ec8.jpg" alt="Ferry Qigu No. 2" loading="lazy"><figcaption><b>Ferry Qigu No. 2</b>The Qigu No. 2 docking in the evening</figcaption></figure>
+    <figure><img src="assets/02f36cf5ddd3.jpg" alt="Fishing Port Boats" loading="lazy"><figcaption><b>Fishing Port Boats</b>Small fishing boats in the harbor and oil tanks in the distance — an everyday Cijin scene</figcaption></figure>
+    <figure><img src="assets/73262998ffbc.jpg" alt="White yachts and red mooring bollards docked by Gushan Harbor, harbor buildings and hills behind" loading="lazy"><figcaption><b>Yachts by Gushan Harbor</b>As the ferry departs, yachts and red mooring bollards line the harbor (ferry video still)</figcaption></figure>
+    <figure><img src="assets/73fa8081c243.jpg" alt="Coconut palms and white railings by the pier, Qihou Mountain in the distance" loading="lazy"><figcaption><b>Coconut Palms at the Pier</b>The hull glides past the pier, Qihou Mountain in the distance behind the coconut palms (ferry video still)</figcaption></figure>
+    <figure><img src="assets/b4f4853e22a7.jpg" alt="Looking across the harbor water toward the Cijin shoreline buildings and Qihou Mountain while the ferry sails" loading="lazy"><figcaption><b>Cijin from the Water</b>After leaving port, across the water the Cijin shoreline buildings and Qihou Mountain draw closer (ferry video still)</figcaption></figure>
+    <figure><img src="assets/48c2af11e6ff.jpg" alt="Gushan Ferry Station Hamasen sign and boarding entrance" loading="lazy"><figcaption><b>Gushan Ferry Station (Hamasen)</b>The boarding entrance on the city side — the ferry to Cijin departs from here</figcaption></figure>
+    <figure><img src="assets/5e521e2f2d61.jpg" alt="Looking from the sea toward the red-brick Cijin Ferry Station building and boarding ramp" loading="lazy"><figcaption><b>Ferry Station from the Sea</b>Before the boat docks, you first see the red-brick station and the yellow-railed ramp</figcaption></figure>
+    <figure><img src="assets/bdedaa3e7395.jpg" alt="A ferry docking under the white arch bridge, several small boats moored in the harbor" loading="lazy"><figcaption><b>White Arch Bridge and Ferry</b>Under the white arch bridge by the harbor, a ferry slowly docks</figcaption></figure>
+    <figure><img src="assets/28f65f865d4b.jpg" alt="A colorfully painted ferry sailing in Kaohsiung Harbor, Qihou Mountain and the lighthouse behind" loading="lazy"><figcaption><b>Colorful Ferry Crossing the Harbor</b>An orange-and-blue ferry sails toward Cijin, Qihou Mountain right behind</figcaption></figure>
+    <figure><img style="object-position:center 30%" src="assets/bc2bb0115384.jpg" alt="The national flag fluttering at the ferry stern, Qihou Mountain and the sea in the distance" loading="lazy"><figcaption><b>Qihou Mountain from the Stern</b>The national flag flutters at the stern as Qihou Mountain recedes</figcaption></figure>
+    <figure><img src="assets/ade6ce2e14a6.jpg" alt="Ferry deck and green hull equipment, the Kaohsiung downtown skyline in the distance" loading="lazy"><figcaption><b>City from the Deck</b>Looking across from the deck, Kaohsiung's downtown towers emerge in the mist</figcaption></figure>
+    <figure><img src="assets/8c7a636a7590.jpg" alt="A large fishing boat docked by Cijin Harbor, harbor buildings behind" loading="lazy"><figcaption><b>Large Fishing Boat at the Harbor</b>A large fishing boat docked at the harbor — fishing is Cijin's daily life</figcaption></figure>
+    <figure><img src="assets/847ae64825a0.jpg" alt="A gray warship moored in Kaohsiung Harbor, the Cijin shoreline settlement behind" loading="lazy"><figcaption><b>Warship in the Harbor</b>A gray warship moored in the harbor, seen from the ferry</figcaption></figure>
+    <figure><img style="object-position:center 35%" src="assets/67a6525452a3.jpg" alt="Kaohsiung Harbor floating dock and cranes, sunlight sparkling on the water" loading="lazy"><figcaption><b>Harbor Floating Dock</b>A huge floating dock and cranes — the industrial scenery of the harbor</figcaption></figure>
+    <figure><img src="assets/b2a1cb02c2ef.jpg" alt="A red oil tanker sailing on the waters of Kaohsiung Harbor" loading="lazy"><figcaption><b>Red Oil Tanker</b>Big ships entering and leaving Kaohsiung Harbor — a common sight from the ferry</figcaption></figure>
+    <figure><img style="object-position:center 40%" src="assets/f79e6bf25cef.jpg" alt="Standing on the ferry pier boardwalk, the docked ferry behind" loading="lazy"><figcaption><b>Souvenir Photo at the Ferry Pier</b>Arriving by ferry, posing with the ferry on the pier boardwalk</figcaption></figure>
+  </div></section>
+  <section class="block"><h3 class="sec">Old Street Snacks</h3><div class="gal-grid">
+    <figure><img class="pos-top" src="assets/341ff5d23d11.jpg" alt="Old Street grilled squid cart, the sign reading grilled squid" loading="lazy"><figcaption><b>Grilled Squid Cart</b>A popular Old Street snack — freshly grilled squid, fragrant all around</figcaption></figure>
+    <figure><img src="assets/b31eae07414c.jpg" alt="Cijin Tourist Fishing Port wooden plaque, large gold characters inlaid on a dark red wooden board" loading="lazy"><figcaption><b>Cijin Tourist Fishing Port</b>A fish-shaped wooden plaque with gold characters; the fishing port is the source of Old Street's seafood flavors</figcaption></figure>
+    <figure><img src="assets/4738c241979d.jpg" alt="Blue sign and storefront of Waner Snack Shop, the original" loading="lazy"><figcaption><b>Waner Snack Shop, the Original</b>NT$100 stir-fry and affordable seafood — a popular old shop beside Qigang Road</figcaption></figure>
+    <figure><img src="assets/ae44eefcc10c.jpg" alt="Old Street candied fruit skewers and hot douhua stall, the red sign showing candied fruit and douhua prices" loading="lazy"><figcaption><b>Candied Fruit Skewers and Hot Douhua</b>Old-fashioned Taiwanese candied fruit skewers lined up in rows, a wooden bucket of hot douhua beside them — the lively look of an Old Street dessert stall</figcaption></figure>
+    <figure><img src="assets/8953fde313a6.jpg" alt="Old Street sliced tomato platter cart, the blue-lettered sign reading sliced tomato platter, tomatoes piled in front of the stall" loading="lazy"><figcaption><b>Sliced Tomato Platter</b>Maji Ice Shop's old-fashioned sliced tomato platter — eating it with dipping sauce is a Kaohsiung local specialty; fresh tomatoes piled before the stall</figcaption></figure>
+    <figure><img src="assets/af2e9f24090d.jpg" alt="Old Street grilled squid and crispy fried seafood stall, red sign, squid and seafood laid out in front" loading="lazy"><figcaption><b>Grilled Squid and Crispy Fried Seafood</b>Fresh squid grilled to order, crispy fried seafood lined up beside it — seafood flavors to eat while strolling Old Street</figcaption></figure>
+    <figure><img src="assets/209c7641dbed.jpg" alt="Old Street seafood restaurant stall, priced seafood of all kinds under the lights, customers picking in front of the stall" loading="lazy"><figcaption><b>Seafood Restaurant Stall</b>All kinds of seafood laid out under the lights with prices marked; customers pick at the stall, cooked to order</figcaption></figure>
+    <figure><img src="assets/c2aa8519b172.jpg" alt="Yuanpin Fried Squid stall, whole golden fried squid standing on the counter under the sign" loading="lazy"><figcaption><b>Yuanpin Fried Squid</b>A whole squid deep-fried golden and crispy, standing on the counter — an eye-catching popular Old Street snack</figcaption></figure>
+  </div></section>
+  <section class="block"><h3 class="sec">Qihou Church</h3><div class="gal-grid">
+    <figure><img src="assets/ba672fa2f650.jpg" alt="Qihou Church Building" loading="lazy"><figcaption><b>Qihou Church Building</b>The Gothic chapel facade, especially solemn under the evening sky</figcaption></figure>
+    <figure><img src="assets/16c409d09ecf.jpg" alt="Qihou Church Sign" loading="lazy"><figcaption><b>Qihou Church Sign</b>The stone tablet of “Qihou Church, Presbyterian Church in Taiwan” and lilies</figcaption></figure>
+  </div></section>
+  <section class="block"><h3 class="sec">Team & Fieldwork Highlights</h3><div class="gal-grid">
+    <figure><img src="assets/4bccbd476295.jpg" alt="Team Group Photo" loading="lazy"><figcaption><b>Team Group Photo</b>The guiding teachers and this year's team members</figcaption></figure>
+  </div></section>
+</section>
+<!-- ================= Interviews ================= -->
+<section class="panel" id="panel-story" role="tabpanel" hidden>
+  <h2>Interviews</h2>
+  <p class="lead">Sight introductions alone aren't moving enough — we went into the island and listened to locals tell Cijin's stories. The interviews below are organized from the on-site interviews of the 2027 entry “Cijin — Island of Seafood Delights.”</p>
+  <div class="ph-grid">
+    <figure class="photo"><img src="assets/d55f78e6c050.jpg" alt="Boats docked by Cijin Harbor and shoreline buildings"><figcaption>Scenery by Cijin Harbor (photographed by our team)</figcaption></figure>
+    <figure class="photo"><img src="assets/02f36cf5ddd3.jpg" alt="Small fishing boats docked in Cijin Fishing Port" loading="lazy"><figcaption>Small boats in Cijin Fishing Port: fishing is this island's earliest way of life (photographed by our team)</figcaption></figure>
+  </div>
+
+  <section class="block">
+    <h3 class="sec">Voices of Local Residents</h3>
+    <div class="grid2">
+      <div class="quote"><span class="who">Resident interview: Mr. Chen and Mr. Cai (living in Cijin for 67 years)</span>
+        <figure>
+          <div class="quote-photos">
+            <img src="assets/cadca98d305e.jpg" alt="Two students with residents Mr. Chen and Mr. Cai in a group photo in a Cijin alley" loading="lazy">
+          </div>
+          <figcaption>Resident interview: Mr. Chen and Mr. Cai</figcaption>
+        </figure>
+        <p>To produce this project we visited Cijin to take photos and gather information. While asking for directions by chance, we met two warm-hearted elders, Mr. Chen and Mr. Cai. They have lived in Cijin from childhood to today, born and raised on this land. Besides loving Cijin Island, they know the local customs and neighborhood affairs like the back of their hands, holding nothing back as they recount their past and witness Cijin's growth. Our interview is briefly organized as follows:</p>
+        <p class="qa"><b>1. How long have you lived in Cijin?</b>We have lived in Cijin for 67 years. We grew up in Cijin from childhood; after marrying and having children, we settled in Cijin and never left this hometown where we grew up, because the residents here are simple and friendly. Although there are many people from elsewhere, everyone always gets along peacefully — after all, Cijin's traditional character is warmth and human kindness.</p>
+        <p class="qa"><b>2. In your sixty-plus years, what changes in Cijin left the deepest impression?</b>From the early days when Wang Yu-Yun was mayor, Cijin wharf had a lot of shipbreaking industry; that was Cijin's most glorious heyday, when finding work or doing business was all good — that was Taiwan's economic miracle. Later, the once-glorious shipbreaking industry was shut down by the government because of mess and pollution, and Cijin declined for a period. This is the change in Cijin that impressed me most, witnessing the rise and fall of Cijin's prosperity and wealth.</p>
+        <p class="qa"><b>3. What construction in Cijin are you most satisfied with?</b>Transport construction, because Cijin is a long, narrow island. In the early days Cijin could only be reached by ferry; in 1984 the cross-harbor tunnel was built. For Cijin residents and local workers it was truly a great blessing, because without the tunnel, on typhoon days the wind and waves were too big and ferries stopped running, making it inconvenient for residents to come and go. With the cross-harbor tunnel, residents gained great convenience, and it also promoted the development of tourism in Cijin.</p>
+        <p class="qa"><b>4. What is your view of tourism in Cijin?</b>Honestly, more people means more vehicles, so of course the air is worse, and alleys often have illegally parked cars. Like the recently completed Old Street — on holidays the crowds are huge, hard to pass through, often causing lots of garbage and mess, especially on the beach, affecting the scenery. But for Cijin's economic development, we have to accept it; we just call on visitors to show public spirit, so that Cijin's beauty can be sustainable and everlasting.</p>
+        <p class="qa"><b>5. For Cijin's future development and the Kaohsiung City Government's construction, what are your expectations?</b>We grew up in Cijin from childhood, watching it transform step by step from a fishing village and the heyday of shipbreaking into today's tourist destination. Over these decades, Cijin has changed a lot; some old places are gone and many new constructions have appeared, and we can't help feeling emotional. We hope that in the future, besides developing tourism, the city government will also care more about Cijin residents' lives — for example improving transport, increasing parking space, and maintaining environmental cleanliness — so visitors and residents alike can enjoy a better quality of life. Although Cijin is just a small island, it has rich history and culture and strong human warmth. We hope that when the government promotes modernization, it won't forget to preserve Cijin's original character, so traditional culture can be passed down generation after generation. Our greatest wish is that Cijin not only be liked by outside visitors, but also make local residents proud, make young people willing to stay, and let this beautiful little island be forever full of vitality and hope.</p>
+      </div>
+      <div class="quote"><span class="who">Fish vendor Mr. Guo (beside Zhongzhou Ferry Station, three generations selling fish for 40 years)</span>
+        <figure>
+          <div class="quote-photos">
+            <img src="assets/341bb27eeb99.jpg" alt="Three students with fish vendor Mr. Guo in a group photo before his stall beside Zhongzhou Ferry Station" loading="lazy">
+            <img src="assets/c3be95bffaad.jpg" alt="Fresh seafood such as crabs, clams, and shrimp in basins on Mr. Guo's fish stall" loading="lazy">
+          </div>
+          <figcaption>Interviewing fish vendor Mr. Guo</figcaption>
+        </figure>
+        <p>Mr. Guo sells fresh seafood and fish beside Zhongzhou Ferry Station. Many visitors stop to look at the live crabs, swordfish, shrimp, and other seafood, curiously taking photos. At the roadside stall beside the ferry station, we had the chance to interview the veteran seafood vendor Mr. Guo and his wife. They work hard selling fish here every day, and also lament that young people can't endure hardship. Because the sea wind is strong and cold, Mr. Guo and his wife wear padded clothes all over and hats on their heads; weekday or holiday, they greet customers by the port, very warmly and patiently explaining each kind of fish — whether or not you buy, they introduce them one by one.</p>
+        <p class="qa"><b>1. Mr. Guo, how long have you been doing business here selling fish (how many years)?</b>Three generations of my family have sold fish here. I inherited my mother's business. I was born here more than forty years ago and grew up in Cijin from childhood; after marrying and having children, I also live in Cijin. My whole life I have traded fish in Cijin, because I deeply love the hometown where I grew up and am used to life here, and I get by fine, because the residents here are simple, friendly, and easy to get along with, so naturally I have accumulated many customers, including outside visitors and local seafood restaurants.</p>
+        <p class="qa"><b>2. Mr. Guo, what fish do you mainly sell here?</b>Although we are a small roadside stall, the variety of fish we sell is large. Depending on the season and what fishermen catch, the main kinds we sell include abalone, shrimp, crab, oysters, scallops, squid, swordfish, flying fish, and more. Many seafood restaurants in Cijin are also my customers — for example, the owners of several seafood restaurants at the temple entrance often come here to buy wholesale.</p>
+        <p class="qa"><b>3. Mr. Guo, what is your view of developing tourism in Cijin?</b>I think that besides local Taiwanese visitors, there are also some foreign visitors, such as Japanese and Korean travelers — some on weekdays, more on holidays. The outlook for tourism development in Cijin looks good. Many visitors come wanting to eat seafood, and Cijin's seafood is cheap, tasty, and fresh. Like the Waner Restaurant, often full on holidays, because its prices are the same as small roadside stalls — each dish basically just NT$100 — and you can taste cheap, fresh seafood dishes. Qihou seafood is really no joke.</p>
+      </div>
+      <div class="quote"><span class="who">Councilor Chen Mei-Juan</span>
+        <figure>
+          <div class="quote-photos">
+            <img src="assets/6ba9963af58d.jpg" alt="Students with Councilor Chen Mei-Juan in a group photo at her service office" loading="lazy">
+            <img src="assets/cc15f62892fe.jpg" alt="Students at the interview scene in Councilor Chen Mei-Juan's service office" loading="lazy">
+          </div>
+          <figcaption>Interviewing Councilor Chen Mei-Juan</figcaption>
+        </figure>
+        <p>“Cijin is a place that makes people relax.”</p>
+        <p class="qa"><b>1. The most needed construction?</b>More and more people come to Cijin for tourism; if homestays and restaurants increase, visitors will have a better journey.</p>
+        <p class="qa"><b>2. Recommended Cijin experiences?</b>Culture: ride a tricycle around Old Street; food: Seafood Street; sights: the beach bicycle path and the Star Tunnel.</p>
+        <p class="qa"><b>3. Future development direction?</b>Community renewal, elevating the cross-harbor tunnel, and coastal protection works.</p>
+        <p class="qa"><b>4. Cijin's culture, food, and tourist sights?</b><br>
+          Culture: Cijin Island already has a long history of 120 years.<br>
+          Food: Grandma's oyster omelet, fried dough twists, fish catch, seafood……<br>
+          Tourist sights: in recent years Cijin has launched a sand sculpture art festival — not just an innovation but also a presentation of art; the recently popular double-decker bus can tour Kaohsiung's popular sights (such as the Pier-2 Art Center).</p>
+      </div>
+      <div class="quote"><span class="who">Councilor Jian Huan-Zong</span>
+        <figure>
+          <div class="quote-photos">
+            <img src="assets/e0936d3612ba.jpg" alt="Students sitting in a circle interviewing in Councilor Jian Huan-Zong's service office" loading="lazy">
+            <img src="assets/4ad25e0a837e.jpg" alt="Councilor Jian Huan-Zong with students and teachers in a group photo at his service office" loading="lazy">
+          </div>
+          <figcaption>Interviewing Councilor Jian Huan-Zong</figcaption>
+        </figure>
+        <p class="qa"><b>1. Why did you choose to serve as a councilor in Cijin?</b>Because here you can see a microcosm of Taiwan (the economy…), and I also hope to improve the environment here during my term.</p>
+        <p class="qa"><b>2. How much funding has the Kaohsiung City Government allocated to Cijin in recent years?</b>For example, Cijin's sewage treatment plant receives government subsidies every year — a feedback fund for the locality.</p>
+        <p class="qa"><b>3. Cijin's future development direction?</b>There was once an idea to build a cable car, but because Cijin's soil is soft, there is a naval port nearby raising national defense issues, environmental concerns, and big ships passing through Kaohsiung Harbor made the cable car's height impossible to decide. So there is a plan to move toward a second cross-harbor tunnel to make transport more convenient.</p>
+        <p class="qa"><b>4. Your feeling about Cijin — please describe it in one sentence.</b>A place with human warmth (for example, ask a local for directions and he will actually take you there; they will also treat you warmly).</p>
+        <p class="qa"><b>5. What construction does Cijin need most?</b>Because tourism is becoming more and more popular, visitors are no longer limited to Taiwanese — foreign guests keep appearing. Not only are hotels needed for visitors to rest, but urban planning renewal is also needed, replacing old houses to drive economic growth.</p>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ================= Narrative ================= -->
+<section class="panel" id="panel-topic" role="tabpanel" hidden>
+  <h2>Narrative</h2>
+  <p class="lead">This project participates in the International CyberFair, taking Cijin, Kaohsiung as its theme and combining fieldwork, interviews, and map marking to produce this travel guide website.</p>
+
+  <section class="block">
+    <h3 class="sec">Project Basic Information</h3>
+    <div class="tbl-wrap topic-info"><table>
+      <tbody>
+        <tr><th style="width:24%">Project Name</th><td><b>Cijin — Island of Seafood Delights</b></td></tr>
+        <tr><th>Competition</th><td>International Schools CyberFair</td></tr>
+        <tr><th>Entry Year</th><td>2027</td></tr>
+        <tr><th>Project Theme</th><td>Cijin's sights, food, transport, and local stories — a travel guide you can follow step by step</td></tr>
+        <tr><th>School</th><td>Kaohsiung Municipal Hai-Qing Vocational High School of Technology and Commerce</td></tr>
+        <tr><th>City / Country</th><td>Kaohsiung City, Taiwan</td></tr>
+        <tr><th>Entry Category</th><td>Category 5: Local Attractions (Natural and Man Made)</td></tr>
+        <tr><th>Website Language</th><td>English</td></tr>
+        <tr><th>Team Size</th><td>10 students (ages 16–18)</td></tr>
+        <tr><th>Website Contents</th><td>Home, Travel Guide, Food Picks, Photo Gallery, Video, Interviews, Narrative, About Us, Site Map, and Bibliography (with Map List), marking 21 sights, food spots, and transport locations</td></tr>
+      </tbody>
+    </table></div>
+    <figure class="photo-wide"><img src="assets/5d9a6ea57f3c.png" alt="English website home page: Cijin — Island of Seafood Delights" loading="lazy"><figcaption>English website home page (Cijin — Island of Seafood Delights)</figcaption></figure>
+  </section>
+
+  <section class="block">
+    <h3 class="sec">Project Summary</h3>
+    <div class="prose">
+      <p>Cijin is a long, narrow <b>sandbar island</b>, facing Kaohsiung Harbor to the east and the Taiwan Strait to the west. Its northern end, once called “Qihou,” is one of the earliest developed places in Kaohsiung: <b>Cijin Tianhou Temple</b> watches over those who put out to sea, while <b>Qihou Fort</b> and <b>Kaohsiung Lighthouse</b> guard the harbor entrance; to the south are the beach, Rainbow Church, Shell Museum, and Windmill Park — one Cijin Road strings together the island's two personalities, lively and leisurely.</p>
+      <p>This website builds on the fieldwork and interviews of the 2027 entry “Cijin — Island of Seafood Delights,” reorganized as an English website: <b>Travel Guide</b>organizes sights, transport, and half-day / full-day itineraries; <b>Food Picks</b>includes Old Street snacks and seafood stir-fry; <b>Photo Gallery</b>includes 95 photos taken by our team on site; <b>Video</b>uses a roughly 2-minute video to introduce Cijin quickly; <b>Interviews</b>records Cijin through the eyes of local residents, a fish vendor, and councilors; <b>Bibliography</b>and at the bottom of the page, a “Map List” marks 21 sights, food spots, and transport locations on one interactive map, filterable by category to check positions.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h3 class="sec">Project Overview</h3>
+    <div class="prose">
+      <p><b>Our community: </b>Cijin is a district of Kaohsiung, long and narrow from north to south, about 11 kilometers. Because of the opening of Kaohsiung Harbor's second entrance, Cijin and Xiaogang were cut apart by a waterway; the cross-harbor tunnel completed in 1984 (Taiwan's first immersed-tube undersea tunnel) became the main link between the two, and Cijin became Kaohsiung's only offshore-island district. The island's northern end is the fishing port and Miaojian Road Old Street, where Tianhou Temple watches over the fishermen who put out to sea; to the south are the beach, lighthouse, and fort — a living island combining fishing, faith, history, and seafood cuisine.</p>
+      <p><b>Project goal: </b>Cijin is a birthplace of culture and fishing; the island has historic sites such as Qihou Fort built in 1874, the lighthouse built in 1883, and Tianhou Temple. Early residents mostly made their living from fishing; in recent years, as catches have declined, many have turned to tourism or work elsewhere. Through this website, we hope more people will discover Cijin's rich tourism and cultural resources, organizing the scattered information on sights, food, transport, and itineraries into a travel guide that can be followed step by step.</p>
+      <p><b>How we made it: </b>We first gathered information from travel websites and official sources and cross-checked it, then took the ferry to the island for fieldwork: interviewing local residents, a fish vendor, and councilors, photographing sights and shops, and verifying incomplete online information one by one. Finally, we organized the fieldwork results into the travel guide, food picks, photo gallery, video, interviews, and an interactive map, with 21 locations marked one by one so readers can filter by sights / food / transport, check positions, and plan their own Cijin trip.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h3 class="sec">Research Motivation</h3>
+    <p class="sub">So close to the city, yet like another world — we want to introduce this little island to more people.</p>
+    <div class="grid3">
+      <div class="info"><span class="tag">Motivation 1</span><h3>The closest “island trip” to us</h3><p>No flights, no long journeys — the MRT plus a ferry gets you there. For students and first-time independent travelers, Cijin is the easiest place to get close to and the best place to practice planning an itinerary.</p></div>
+      <div class="info"><span class="tag">Motivation 2</span><h3>One island holding history and daily life</h3><p>The faith of Tianhou Temple, the coastal-defense memories of the fort and lighthouse, the daily life of the fishing port, the food of Old Street — Cijin is not just a tourist spot but a living island that still breathes, and it deserves to be recorded well.</p></div>
+      <div class="info"><span class="tag">Motivation 3</span><h3>The information is scattered; we organized it</h3><p>Information on sights, food, transport, and itineraries is scattered across many websites, and first-time visitors often don't know how to string it together. We organized the fieldwork results of past teams, marked each place on a map, and made a travel guide you can follow step by step.</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h3 class="sec">How We Made It</h3>
+    <p class="sub">From gathering information and fieldwork to building the website — step by step, we brought Cijin onto the web page.</p>
+    <div class="grid3">
+      <div class="info"><h3>1. Gathering Information</h3><p>First, we organized candidate sights and shops from travel websites and official information, cross-checking addresses, business information, and historical background to make a fieldwork list; verified sources are included on the “Bibliography” page.</p></div>
+      <div class="info"><h3>2. Fieldwork</h3><p>The 2027 team took the ferry to the island and interviewed local residents, a fish vendor, and councilors; this year's team set out early in the morning from the Labor Women's Memorial Park in the south, passing the Life Memorial Hall, Shell Museum, Sea Pearl, and Minmin Temple, photographing all the way north to Tianhou Temple — the photos are in the “Photo Gallery.”</p></div>
+      <div class="info"><h3>3. Building the Website</h3><p>We organized the fieldwork results into pages such as the travel guide, food picks, and video, and made an interactive map: 21 locations marked one by one, filterable by sights / food / transport, so readers can check positions and plan their own Cijin trip.</p></div>
+    </div>
+    <figure class="photo-wide"><img src="assets/090d649bbdcf.jpg" alt="Group photo of our team members" loading="lazy"><figcaption>Group photo of our team members</figcaption></figure>
+  </section>
+
+  <section class="block">
+    <h3 class="sec">What We Learned</h3>
+    <div class="grid3">
+      <div class="info"><h3>Learning to Verify and Organize</h3><p>Information online is not always correct; we learned to cross-check multiple sources, confirm on site, and then organize scattered data into a guide readers can actually use.</p></div>
+      <div class="info"><h3>Learning to Interview and Record</h3><p>Our first interviews missed the key points; later we designed questions in advance, had teachers check them, and recorded item by item during interviews, so the website gained Cijin's stories and history, not just sight introductions.</p></div>
+      <div class="info"><h3>Learning Division of Labor and Cooperation</h3><p>With many classes on weekdays and limited time, we reallocated manpower and schedules and constantly confirmed progress to complete the information gathering, photography, writing, and web production one by one.</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h3 class="sec">Project Narrative</h3>
+    <div class="prose">
+      <p><b>Our community: </b>Cijin is a district of Kaohsiung, long and narrow from north to south, about 11 kilometers. Because of the opening of Kaohsiung Harbor's second entrance, Cijin and Xiaogang were cut apart by a waterway; the cross-harbor tunnel completed in 1984 (Taiwan's first immersed-tube undersea tunnel) became the main link between the two, and Cijin became Kaohsiung's only offshore-island district.</p>
+      <p><b>Project summary: </b>Cijin is a birthplace of culture and fishing; the island has second- and third-grade historic sites such as Qihou Fort built in 1874, the lighthouse built in 1883, and Tianhou Temple. Early residents mostly made their living from fishing; in recent years, as catches have declined, many have turned to tourism or work elsewhere. Through this website, we hope more people will discover Cijin's rich tourism and cultural resources.</p>
+      <h4>Our Community (Cijin)</h4>
+      <p>Cijin is a long, narrow little island off Kaohsiung Harbor, facing Kaohsiung Harbor to the east and the Taiwan Strait to the west, reachable by ferry. The island's northern end is the fishing port and Miaojian Road Old Street, where Tianhou Temple watches over the fishermen who put out to sea and Old Street is full of seafood restaurants and snack stalls; to the south are the beach, lighthouse, and fort — a living island combining fishing, faith, history, and seafood cuisine.</p>
+      <h4>Joining the Competition</h4>
+      <p>The student responsible for web design is a second-year high school student; although he had some experience, he still worried about whether the work could be delivered on time.</p>
+      <p>Teachers and third-year seniors gave us direction and enthusiastic help, and all team members spent a lot of time learning and practicing.</p>
+      <p>Because there are seven classes on weekdays and school ends after 4 p.m., there wasn't enough time to make web pages; we could only gather information during breaks and after school, and confirm progress through Line and Gmail.</p>
+      <p>Problems also arose in the process: the gathered information missed the key points, some parts were delayed, the data was poorly organized, and web production stalled for a time.</p>
+      <p>We rearranged manpower and schedules, with those who finished their own work supporting other members; teachers repeatedly reminded us of this difficulty and guided us on how to gather useful information.</p>
+      <p>The information on Cijin sights and food we found online was not complete enough; much of it needed to be verified in person in Cijin through fieldwork and interviews.</p>
+      <p>Before interviews, everyone had to propose questions first so the interviews would go smoothly; afterward, teachers would check whether the information we gathered from the interviews was valid.</p>
+      <p>We visited places all over Cijin but without a focused theme, and didn't obtain more effective information.</p>
+      <p>Teachers had to check and revise our questions in advance, and then we made a new questionnaire; during on-site visits, we also had to record the details of our inquiries.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h3 class="sec">Problems and Difficulties</h3>
+    <div class="grid2">
+      <div class="info"><h3>Difficulty 1: Not Enough Time and Division of Labor</h3><p>With seven classes on weekdays and school ending after 4 p.m., there wasn't enough time to make web pages, and the student responsible for web design also worried about delivering on time. We could only gather information during breaks and after school and confirm progress through Line and Gmail; at the same time we reallocated manpower and schedules, with those who finished their own work supporting other members, and teachers and third-year seniors gave us direction and enthusiastic help, so we caught up with the schedule.</p></div>
+      <div class="info"><h3>Difficulty 2: Unfocused Information, Not Moving Enough</h3><p>The gathered information missed the key points; some parts were delayed and poorly organized, and web production stalled for a time; although there was a lot of data, it felt insufficient to move people's hearts. Teachers repeatedly reminded us of this difficulty and guided us on how to gather useful information; we went out to interview locals, so the website gained Cijin's stories and history.</p></div>
+      <div class="info"><h3>Difficulty 3: Interview Question Design and Experience</h3><p>Our first interviews missed the key points; we visited places all over Cijin without focus and didn't obtain more effective information. Before interviews, everyone had to propose questions first; teachers checked and revised our questions in advance, and then we made a new questionnaire; during on-site visits we recorded the details of our inquiries item by item, and afterward teachers checked whether the information gathered from the interviews was valid — after that, the interviews went much more smoothly.</p></div>
+      <div class="info"><h3>Difficulty 4: Fieldwork, Verification, and Photography</h3><p>The information on Cijin sights and food we found online was not complete enough; much of it needed to be verified in person in Cijin through fieldwork and interviews; the photos we first took were also often unclear and unfocused. We took the ferry to the island to verify one by one, referenced photography works on other websites, and asked photographers for advice, finally taking usable photos and marking 21 locations one by one on the map to check positions.</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h3 class="sec">Contribution</h3>
+    <div class="tbl-wrap tbl-scroll"><table>
+      <thead><tr><th style="width:20%">Members</th><th>Work Items</th><th class="pct" style="width:16%">Percentage</th></tr></thead>
+      <tbody>
+        <tr><td><b>Students</b></td><td><ul class="contrib-items"><li>Discussing the theme</li><li>Planning research progress</li><li>Gathering information</li><li>Filling in progress reports</li><li>Planning the itinerary</li><li>Photography and recording</li><li>Project web design</li></ul></td><td class="pct">50%</td></tr>
+        <tr><td><b>Guiding Teachers</b></td><td><ul class="contrib-items"><li>Participating in project research</li><li>Proposing the project theme and plan</li><li>Project research data analysis</li><li>Checking student progress from time to time</li><li>Computer technology guidance</li><li>Web guidance and review</li></ul></td><td class="pct">35%</td></tr>
+        <tr><td><b>Others</b></td><td><ul class="contrib-items"><li>Passersby</li><li>Shop staff</li></ul></td><td class="pct">15%</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+</section>
+
+<!-- ================= About Us ================= -->
+<section class="panel" id="panel-about" role="tabpanel" hidden>
+  <h2>About Us</h2>
+  <p class="lead">We are a group of students who love the sea and love doing things well. This website is our project entry for the International CyberFair.</p>
+  <div class="grid2">
+    <div class="info" style="grid-column:1/-1">
+      <h3>This Year's Production Team</h3>
+      <p>School: Kaohsiung Municipal Hai-Qing Vocational High School of Technology and Commerce</p>
+      <p>Class / Club: Data Processing Department / Emerging Technology Club</p>
+      <p>Guiding teachers: Zhang Jian-Yuan (computer teacher), Zhang Meng-Ting (English teacher)</p>
+      <p>Entry category: Category 5: Local Attractions (Natural and Man Made)</p>
+      <p>Team: 10 students (ages 16–18), with division of labor covering data organization, interviews, photography, video, and web design.</p>
+      <p>This website builds on the photos, interviews, and structure of the 2027 entry “Cijin — Island of Seafood Delights,” reorganized as an English website with pages for the travel guide, food picks, photo gallery, video, and interviews.</p>
+    </div>
+    <figure class="photo photo-full"><img src="assets/4bccbd476295.jpg" alt="Guiding teachers and team students in a group photo" loading="lazy"><figcaption>Group photo of the guiding teachers and this year's team (photographed by our team)</figcaption></figure>
+    <figure class="photo photo-full"><img src="assets/2b6726a4abe9.jpg" alt="Five team members in a group photo before the display board" loading="lazy"><figcaption>Group photo of our team members</figcaption></figure>
+  </div>
+
+  <section class="block">
+    <h3 class="sec">Guiding Teachers</h3>
+    <p class="sub">The two teachers who led us to complete this project.</p>
+    <div class="grid2">
+      <article class="teacher">
+        <img src="assets/6b840163d1d3.png" alt="Photo of computer teacher Zhang Jian-Yuan" loading="lazy">
+        <div class="body">
+          <span class="tag">Computer Teacher</span>
+          <h3>Zhang Jian-Yuan</h3>
+          <p class="en">Chang, Chien-Yuan</p>
+          <p><b>Title: </b>Computer Teacher</p>
+          <p><b>Specialty: </b>Programming, web design</p>
+        </div>
+      </article>
+      <article class="teacher">
+        <img src="assets/f77432bb06be.png" alt="Photo of club teacher Zhang Meng-Ting" loading="lazy">
+        <div class="body">
+          <span class="tag">Club Teacher</span>
+          <h3>Zhang Meng-Ting</h3>
+          <p class="en">Chang, Meng-Ting</p>
+          <p><b>Title: </b>English Teacher</p>
+          <p><b>Specialty: </b>Translation</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block">
+    <h3 class="sec">Team Division of Labor</h3>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th style="width:24%">Name</th><th style="width:28%">Responsibilities</th><th>One-Line Introduction</th></tr></thead>
+      <tbody>
+        <tr><td>Liu Yi-Hui</td><td>Team leader / progress coordination</td><td>Serves as team leader, responsible for coordinating team progress and division of labor.</td></tr>
+        <tr><td>Gao Pin-He</td><td>Information gathering / interviews</td><td>Responsible for gathering information on Cijin sights and food, and participating in local interviews.</td></tr>
+        <tr><td>Ding Ming-Cheng</td><td>Photography / photo organization</td><td>Responsible for fieldwork photography and photo organization, recording Cijin's scenery and daily life.</td></tr>
+        <tr><td>Xu Yu-Shan</td><td>Web production / map marking</td><td>Responsible for website production and map marking, so readers can check positions and plan itineraries.</td></tr>
+        <tr><td>Wu Zhao-Ying</td><td>Writing / proofreading</td><td>Responsible for project writing and proofreading, organizing fieldwork and interview content.</td></tr>
+        <tr><td>Yan Zi-Cheng</td><td>Video production</td><td>Responsible for project video production, presenting Cijin's sights and food specialties.</td></tr>
+        <tr><td>Guo You-Fang</td><td>Translation proofreading</td><td>Responsible for translation and proofreading, helping introduce the project content to more readers.</td></tr>
+        <tr><td>Hong Yi-Han</td><td>Website layout / photo arrangement</td><td>Responsible for website layout and photo arrangement, organizing page presentation.</td></tr>
+        <tr><td>Xie Min-Shan</td><td>Visit record organization</td><td>Responsible for recording visit and interview content and organizing it into complete records.</td></tr>
+        <tr><td>Ma Wei-Le</td><td>Data organization / content proofreading</td><td>Responsible for data classification and organization and content proofreading, helping complete the website content.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="block">
+    <h3 class="sec">How We Did This Project</h3>
+    <div class="grid3">
+      <div class="info"><h3>1. Gathering Information</h3><p>First, we organized candidate sights and shops from travel websites and official information, cross-checking addresses and business information to make a fieldwork list.</p></div>
+      <div class="info"><h3>2. Fieldwork</h3><p>The 2027 team took the ferry to the island to interview locals; this year's team photographed from the Labor Women's Memorial Park to Tianhou Temple early in the morning — the photos are in the “Photo Gallery.”</p></div>
+      <div class="info"><h3>3. Building the Website</h3><p>We organized the fieldwork results into the travel guide, food picks, video, and interactive map, so readers can filter by category, check positions, and plan their own Cijin trip.</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h3 class="sec">Production Process and Reflections</h3>
+    <div class="grid3">
+      <div class="info"><h3>The Day of Fieldwork</h3><p>Setting out early in the morning from the Labor Women's Memorial Park in the south, passing the Life Memorial Hall, Shell Museum, Sea Pearl, and Minmin Temple, walking north all the way to Tianhou Temple, we finished photographing the sights before the Old Street crowds appeared. Cijin on a cloudy day lacked blue skies but had more of the everyday feel of a fishing-port island.</p></div>
+    </div>
+    <div class="ph-grid">
+      <figure class="photo"><img src="assets/cf1717f71d5b.jpg" alt="Group photo with the Sea Pearl installation during fieldwork" loading="lazy"><figcaption>Fieldwork: Sea Pearl at the Coastal Park (photographed by our team)</figcaption></figure>
+      <figure class="photo"><img src="assets/a8bc123996a9.jpg" alt="Photographing the Tianhou Temple Ping'an Bridge Archway and Old Street during fieldwork" loading="lazy"><figcaption>Fieldwork: Ping'an Bridge Archway at Tianhou Temple (photographed by our team)</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <h3 class="sec">Working Log</h3>
+    <div class="worklog">
+      <p>For first-year students who had just joined the Emerging Technology Club, the Global CyberFair was a stage both fresh and full of challenges. At first, we knew almost nothing about project research, information gathering, and website production, and inevitably felt unfamiliar and uneasy. However, under the patient guidance of third-year seniors, we gradually found our direction and began to experience the sense of accomplishment of completing a task together.</p>
+      <p>Because some team members live in Cijin, on holidays we often had the chance to visit this beautiful little Kaohsiung island. Cijin has charming coastal scenery, rich history and culture, and unforgettable seafood cuisine, attracting many domestic and foreign visitors.</p>
+      <p>Watching visitors shuttle through Cijin's streets and alleys, we couldn't help thinking: as Kaohsiung students, could we use our own strength to let more people see the beauty of our hometown?</p>
+      <p>Thus, the idea of “building a website introducing Cijin's specialties” quietly sprouted in everyone's hearts.</p>
+      <p>After discussion, all members agreed with this direction and decided to work together, through project research and website building, to introduce Cijin's natural scenery, local culture, and specialty food to more people.</p>
+      <p>From initial ignorance to gradually mastering research and production skills, we kept growing through discussion, trial, and revision. This journey made us understand that the meaning of participating in the International CyberFair is not just striving for good results, but more importantly learning to explore actively, face challenges bravely, and through teamwork turn the ideas in our hearts step by step into real results.</p>
+      <dl>
+        <div class="entry"><dt>September 17, 2026</dt><dd>Decided the competition category we would enter.</dd></div>
+        <div class="entry"><dt>September 22, 2026</dt><dd>Prepared registration and translated related information.</dd></div>
+        <div class="entry"><dt>October 6, 2026</dt><dd>Discussed the theme and content of our entry.</dd></div>
+        <div class="entry"><dt>October 13 – October 24, 2026</dt><dd>Assigned tasks to team members:
+          <ol>
+            <li>Designing the website with Adobe MUSE CC/Muse AI</li>
+            <li>Arranging the website layout</li>
+            <li>Visiting sights and interviewing locals</li>
+            <li>Taking and organizing photos</li>
+            <li>Recording visit and interview content</li>
+            <li>Making the video with Canva</li>
+            <li>Translating text and layout</li>
+            <li>Arranging photos on the website</li>
+          </ol></dd></div>
+        <div class="entry"><dt>November 4, 2026</dt><dd>Discussed the places we planned to visit.</dd></div>
+        <div class="entry"><dt>December 6, 2026</dt><dd>Planned the website content and arranged the layout.</dd></div>
+        <div class="entry"><dt>December 22, 2026</dt><dd>Designed more content for the website.</dd></div>
+        <div class="entry"><dt>January 6, 2027</dt><dd>Discussed and selected the places to visit and interview subjects. Interviewed together with teachers, including local residents, a fish vendor, visitors, scenic-area vendors, and food shop owners, and consulted councilors on the development and management of Cijin's tourism industry.</dd></div>
+        <div class="entry"><dt>January 10, 2027</dt><dd>Built the web pages and uploaded the results completed by all members.</dd></div>
+        <div class="entry"><dt>January 19, 2027</dt><dd>Discussed the places we had visited, organized all the gathered data, and made complete records.</dd></div>
+        <div class="entry"><dt>February 25, 2026 – March 8, 2027</dt><dd>
+          <p>This winter, we learned about the International Schools CyberFair and decided to enter this competition. It was our first time entering an international competition, and the pressure was great. We began discussing the theme and assigning tasks; gradually, our scattered habits disappeared and everything proceeded smoothly. Over the past few months, we visited many sights and food shops and interviewed locals to understand Cijin tourism; after gathering related information, we organized and classified it and kept visit and interview records.</p>
+          <p>As the deadline arrived, our final work was at last completed. We don't know whether we can win the competition, but we know that to complete this meaningful task, we put in a lot of effort. We are very happy to have had the chance to experience this incredible journey. At the beginning, we couldn't imagine completing this task. Over the past few months, we sometimes rode in teachers' cars on holidays to interview locals. Thanks to the Kaohsiung city councilors, residents, and well-known shop owners — this is the most important thing for all of us. Some things we couldn't do completely according to the competition rules, but we did our best to present our hometown's changes and beautiful scenery, willing to give everything to achieve the goal and promote the local tourism industry, and this drive comes from our love for the citizens of Kaohsiung.</p>
+        </dd></div>
+        <div class="entry"><dt>March 1, 2027</dt><dd>Corrected all errors.</dd></div>
+        <div class="entry"><dt>March 5, 2027</dt><dd>Completed the entire website construction.</dd></div>
+        <div class="entry"><dt>March 9, 2027</dt><dd>Checked all items and uploaded the home page to the website server.</dd></div>
+      </dl>
+    </div>
+  </section>
+</section>
+
+<!-- ================= Bibliography ================= -->
+<section class="panel" id="panel-refs" role="tabpanel" hidden>
+  <h2>Bibliography</h2>
+  <p class="lead">This website's content is organized from the 2027 entry team's fieldwork, interviews, and the public sources below, cross-verified. Please cite the source when quoting; business hours, fares, and schedules follow each organization's latest announcements. At the bottom of this page is the “Map List,” with 21 sights, food spots, and transport locations marked on one map, filterable by category.</p>
+  <div class="ref-list">
+    <div class="ref"><h3>Cijin Sights & Food Roundup (travel blog)</h3><p>One source of the candidate list of sights and shops, checked against on-site fieldwork.</p><a href="https://bobbytravel.tw/qijin/" target="_blank" rel="noopener">https://bobbytravel.tw/qijin/</a></div>
+    <div class="ref"><h3>Cijin One-Day Trip Guide (travel blog)</h3><p>Reference for itinerary routes and shop information, adjusted according to actual walking times.</p><a href="https://bobowin.blog/cijin20/" target="_blank" rel="noopener">https://bobowin.blog/cijin20/</a></div>
+    <div class="ref"><h3>Kaohsiung Travel Website / Tourism Bureau, Kaohsiung City Government</h3><p>Verification of sight opening hours and event information.</p><a href="https://khh.travel" target="_blank" rel="noopener">https://khh.travel</a></div>
+    <div class="ref"><h3>Kaohsiung City Shipping Company (ferry schedules and fares)</h3><p>Ferry schedules, fares, and last ferry times follow the company's announcements.</p><a href="https://kcs.kcg.gov.tw/Content_List.aspx?n=915ACA6992E427C4" target="_blank" rel="noopener">https://kcs.kcg.gov.tw/Content_List.aspx?n=915ACA6992E427C4</a></div>
+    <div class="ref"><h3>Cultural Affairs Bureau, Kaohsiung City Government (historic site data)</h3><p>Background data on cultural assets such as Qihou Fort and Kaohsiung Lighthouse (Kaohsiung Cultural Assets website).</p><a href="https://heritage.kcg.gov.tw/" target="_blank" rel="noopener">https://heritage.kcg.gov.tw/</a></div>
+    <div class="ref"><h3>Official and Thematic Data (verification categories)</h3><p>Thematic pages on the Cijin District Office, ferry information, Star Tunnel, Coastal Park, Windmill Park, Shell Museum, Rainbow Church, lighthouse, Sea Pearl, sand sculpture art, and more, all cited after cross-checking.</p></div>
+    <div class="ref"><h3>Labor Women's Memorial Park (Wikipedia)</h3><p>Verification of the 1973 Gaozhong No. 6 ferry disaster and the 2008 renaming history.</p><a href="https://zh.wikipedia.org/wiki/%E5%8B%9E%E5%8B%95%E5%A5%B3%E6%80%A7%E7%B4%80%E5%BF%B5%E5%85%AC%E5%9C%92" target="_blank" rel="noopener">https://zh.wikipedia.org/wiki/Labor Women's Memorial Park</a></div>
+    <div class="ref"><h3>Minmin Temple (Taiwan Religion and Folk Culture Platform)</h3><p>Enshrines Guanyin Bodhisattva as its main deity; address: No. 788, Cijin 3rd Road, Cijin District, Kaohsiung City.</p><a href="https://trfc.tw/temple/TWN015696" target="_blank" rel="noopener">https://trfc.tw/temple/TWN015696</a></div>
+    <div class="ref"><h3>Cijin Life Memorial Hall (Mortuary Services Office, Kaohsiung City)</h3><p>Columbarium location and contact information; address: No. 50, Cijin 3rd Road, Cijin District, Kaohsiung City.</p><a href="https://mso.kcg.gov.tw/cp.aspx?n=7EEA0D306412ED3A" target="_blank" rel="noopener">https://mso.kcg.gov.tw/cp.aspx?n=7EEA0D306412ED3A</a></div>
+    <div class="ref"><h3>Team Fieldwork Records</h3><p>The interviews were personally recorded by the 2027 team; our team took 95 photos during fieldwork, included in the “Photo Gallery,” covering sights such as the ferry, Qihou Church, Qihou Fort, Cijin Lighthouse, Sea Pearl, Star Tunnel, Cijin Beach, Windmill Park, War and Peace Memorial Park, Cijin Avenue, and the Cijin Dao Hotel.</p></div>
+  </div>
+  <div class="notebox"><p>📌 Data organized: December 2026. Map positions are approximate markers; for actual navigation, click each card's Google Maps link.</p></div>
+  <section class="block" id="refs-map">
+    <h3 class="sec">Map List</h3>
+    <p class="sub">All 21 sights, food spots, and transport locations are on this map. Click a list card or a map number and the two sides correspond to each other; you can also filter by category.</p>
+  <nav class="filters" aria-label="Category filter">
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="spot" aria-pressed="false">Sights</button>
+    <button type="button" data-filter="food" aria-pressed="false">Food</button>
+    <button type="button" data-filter="trans" aria-pressed="false">Transport</button>
+    <span class="count" id="count"></span>
+  </nav>
+  <div class="layout">
+    <div class="mapbox">
+      <div id="map" role="application" aria-label="Cijin interactive map"></div>
+      <div class="map-fallback" id="mapFallback">
+        <img src="assets/c75cf2526812.png" width="900" height="620" alt="Map of Cijin sight and food locations: markers distributed around the northern Old Street area and the southern coast of Cijin Island">
+      </div>
+      <div class="map-note">Numbers match the list on the right (below on mobile); markers around the northern Old Street are denser — zoom in on the map to view.<span id="attr"></span></div>
+    </div>
+    <div class="list" id="list"></div>
+  </div>
+  </section>
+</section>
+</main>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Enlarge photo">
+  <button type="button" id="lbClose">Close ✕</button>
+  <img id="lbImg" alt="">
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<footer>
+  <p class="ft">Cijin · Island of Seafood Delights</p>
+  <p>International CyberFair entry · School and team information on “About Us”<br>Photos taken on site by our team (including the 2027 entry team) · Information follows on-site and official announcements</p>
+</footer>
+
+<script src="assets/e3b2801fb841.js"></script>
+<script src="assets/75369e1acd1f.js"></script>
+<script>
+var PLACES=[
+ {name:"Cijin Ferry Station",cat:"trans",lat:22.61419,lng:120.26949,addr:"No. 10, Haian Road, Cijin District, Kaohsiung City",desc:"The gateway to Cijin by ferry from Gushan; a few minutes' walk after landing brings you to Old Street and Tianhou Temple."},
+ {name:"Cijin Old Street (Miaojian Road)",cat:"spot",lat:22.61200,lng:120.26790,addr:"Around Miaojian Road, Cijin District, Kaohsiung City",desc:"Cijin's liveliest street, with seafood restaurants, snack stalls, and souvenirs lined along the road — eating as you walk is just right.",stay:"1–1.5 hours",stars:5,file:"old-street.jpg",img:"assets/e0a69faa9fd1.jpg",grp:"history"},
+ {name:"Cijin Tianhou Temple",cat:"spot",lat:22.61343,lng:120.26846,addr:"No. 93, Miaojian Road, Cijin District, Kaohsiung City",desc:"Cijin's faith center and an Old Street landmark; the area around the temple plaza is also where snack stalls gather.",stay:"20–30 minutes",stars:4,file:"tianhou-temple.jpg",img:"assets/94803261ba5b.jpg",grp:"history"},
+ {name:"Qihou Church",cat:"spot",lat:22.61179,lng:120.26747,addr:"No. 13, Miaojian Road, Cijin District, Kaohsiung City",desc:"Qihou Church of the Presbyterian Church in Taiwan, one of Kaohsiung's earliest Protestant chapels; the Gothic building stands out beside Old Street — please respect worship times when visiting.",stay:"20 minutes",stars:4,file:"qihou-church.jpg",img:"assets/ba672fa2f650.jpg",grp:"history"},
+ {name:"Cijin Beach",cat:"spot",lat:22.60840,lng:120.26821,addr:"Beside No. 1, Miaojian Road, Cijin District, Kaohsiung City",desc:"The long beach connects with the Coastal Park — good for paddling, watching sunsets, and flying kites; when swimming, mind the open water area.",stay:"40–60 minutes",stars:5,file:"beach.jpg",img:"assets/27a22f550fca.jpg"},
+ {name:"Kaohsiung Lighthouse (Qihou Lighthouse / Cijin Lighthouse)",cat:"spot",lat:22.61398,lng:120.26598,addr:"No. 34, Qixia Lane, Cijin District, Kaohsiung City",desc:"The white octagonal tower stands on Qihou Mountain, overlooking Kaohsiung Harbor and the Cijin settlement — a classic landmark of the island.",stay:"40 minutes",stars:5,file:"lighthouse.jpg",img:"assets/38889c2a16fa.jpg",grp:"history"},
+ {name:"Qihou Fort",cat:"spot",lat:22.61318,lng:120.26444,addr:"Around Lane 1, Miaojian Road, Cijin District, Kaohsiung City",desc:"A Qing-dynasty coastal defense fort historic site, on Qihou Mountain together with the lighthouse; climb up to see the harbor area and ships on the open sea.",stay:"30 minutes",stars:4,file:"fort.jpg",img:"assets/7e443dd47a19.jpg",grp:"history"},
+ {name:"Star Tunnel",cat:"spot",lat:22.61147,lng:120.26746,addr:"Lane 1, Miaojian Road, Cijin District, Kaohsiung City (around the entrance beside the beach)",desc:"A tunnel through Qihou Mountain with starry-sky paintings inside; the exit is the rocky shore and waves, and the evening light is most beautiful.",stay:"20–30 minutes",stars:4,file:"tunnel.jpg",img:"assets/abd26515bc0f.jpg"},
+ {name:"Rainbow Church",cat:"spot",lat:22.60237,lng:120.27350,addr:"No. 990, Cijin 3rd Road, Cijin District, Kaohsiung City",desc:"A colorful geometric installation beside the Coastal Park, reflected in the pool — a popular photo spot at sunset.",stay:"30 minutes",stars:5,file:"rainbow-church.jpg",img:"assets/b4d732941727.jpg"},
+ {name:"Cijin Shell Museum",cat:"spot",lat:22.60087,lng:120.27499,addr:"No. 887, Cijin 3rd Road, Cijin District, Kaohsiung City",desc:"An exhibition hall collecting large numbers of shell and crab specimens — a good place for families and a rainy-day backup; often closed on Mondays.",stay:"40–60 minutes",stars:4,file:"shell-museum.jpg",img:"assets/7087e41457fc.jpg"},
+ {name:"Cijin Windmill Park",cat:"spot",lat:22.57992,lng:120.29286,addr:"Cijin 2nd Road, Cijin District, Kaohsiung City (around opposite the district office)",desc:"Seven white windmills turning along the coastal lawn — open and relaxing, with healing sunset silhouettes in the evening.",stay:"40 minutes",stars:4,file:"windmill-park.jpg",img:"assets/57a899cb1a70.jpg"},
+ {name:"War and Peace Memorial Park Theme Hall",cat:"spot",lat:22.59120,lng:120.28289,addr:"No. 701, Cijin 2nd Road, Cijin District, Kaohsiung City",desc:"A theme hall commemorating Taiwanese veterans and war history, adding historical depth to a Cijin trip; often closed on Mondays.",stay:"40–60 minutes",stars:4,file:"war-memorial.jpg",img:"assets/6440393861a2.jpg"},
+ {name:"Minmin Temple",cat:"spot",lat:22.60293,lng:120.27423,addr:"No. 788, Cijin 3rd Road, Cijin District, Kaohsiung City",desc:"A Buddhist temple enshrining Guanyin Bodhisattva as its main deity; the yellow mountain gate and Four Heavenly Kings stone carvings are landmarks beside the Coastal Park — please keep quiet when entering to worship.",stay:"20 minutes",stars:3,file:"minmin-temple-gate.jpg",img:"assets/6f8b0bf6958c.jpg",grp:"history"},
+ {name:"Labor Women's Memorial Park",cat:"spot",lat:22.60061,lng:120.27648,addr:"Cijin 3rd Road, Cijin District, Kaohsiung City (beside Cijin Junior High School)",desc:"In the 1973 “Gaozhong No. 6” ferry disaster, 25 young women workers heading to the export processing zone lost their lives; in 2008 it was renamed the Labor Women's Memorial Park, and the pink lotus memorial is carved with their names — an important stop for understanding Taiwan's labor history; please visit with respect.",stay:"20–30 minutes",stars:4,file:"labor-park-lotus.jpg",img:"assets/271a64021cc3.jpg",grp:"history"},
+ {name:"Cijin Life Memorial Hall",cat:"spot",lat:22.59538,lng:120.28136,addr:"No. 50, Cijin 3rd Road, Cijin District, Kaohsiung City",desc:"A municipal columbarium facility whose park architecture and landscape design have won architectural awards; not a tourist sight — just admire the exterior in passing and do not disturb families holding memorial services.",stay:"Exterior in passing",stars:3,file:"life-memorial-sign.jpg",img:"assets/4a08841e3538.jpg",grp:"history"},
+ {name:"Yajiao Live Seafood",cat:"food",lat:22.61190,lng:120.26792,addr:"No. 22, Miaojian Road, Cijin District, Kaohsiung City",desc:"A long-established seafood restaurant on Old Street, often chosen by locals for gatherings.",sig:"Salted egg yolk squid, garlic-steamed abalone, seafood stir-fry",stay:"Full meal",stars:5,file:"yajiao.jpg",img:"assets/ef2fa173d1d8.jpg"},
+ {name:"Cijin Seafood Street (Miaojian Road seafood restaurant cluster)",cat:"food",lat:22.61209,lng:120.26788,addr:"Around No. 35, Miaojian Road, Cijin District, Kaohsiung City",desc:"Seafood restaurants line Old Street, freshly caught and freshly stir-fried; confirm market prices and portions before ordering.",sig:"Fresh catch seafood, grilled oysters, stir-fried clams",stay:"Full meal",stars:4,file:"seafood-street.jpg",img:"assets/e0a69faa9fd1.jpg"},
+ {name:"Peng Sao Sweet Potato Cakes",cat:"food",lat:22.61349,lng:120.26779,addr:"No. 40, Tongshan Road, Cijin District, Kaohsiung City (near Tianhou Temple)",desc:"Freshly fried sweet potato balls, crispy outside and soft inside with bursting syrup; mostly sold from the afternoon — eat in small bites while hot.",sig:"Sweet potato cakes",stay:"Snack",stars:5,file:"sweet-potato.jpg",img:"assets/b93e0264cdf3.jpg"},
+ {name:"A-Ru Grilled Squid",cat:"food",lat:22.61073,lng:120.26787,addr:"Fengshou Plaza, Cijin District, Kaohsiung City (Old Street food area)",desc:"Freshly grilled squid, sweet and springy; take a number to pick up your order — stroll Old Street first, then come back for it.",sig:"Grilled squid",stay:"Snack",stars:5,file:"grilled-squid.jpg",img:"assets/33daefcd81ac.jpg"},
+ {name:"Gushan Ferry Station",cat:"trans",lat:22.61991,lng:120.27049,addr:"No. 88, Binhai 1st Road, Gushan District, Kaohsiung City",desc:"The ferry station on the city side, a walk from MRT Sizihwan Station — the ferry to Cijin departs from here."},
+ {name:"Kaohsiung Harbor Cross-Harbor Tunnel (Cijin end)",cat:"trans",lat:22.56194,lng:120.31248,addr:"Cross-Harbor Tunnel, Cijin District, Kaohsiung City",desc:"The channel for driving in and out of Cijin's southern end — most convenient for Windmill Park and Zhongzhou food."}
+];
+var CAT={spot:"Sights",food:"Food",trans:"Transport"};
+var CAM='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 7l1.5-2.5h5L16 7"/></svg>';
+function stars(n){var s="";for(var i=0;i<5;i++)s+=(i<n?"★":"☆");return s;}
+
+/* ---- */
+function guideCard(p,i){
+  var el=document.createElement("article"); el.className="gcard";
+  var head=p.img?'<img src="'+p.img+'" alt="'+p.name+' — on-site photo" loading="lazy">':'<div class="ph-box">'+CAM+'<span class="ph-title">Photo to be added</span></div>';
+  el.innerHTML=head
+    +'<div class="body"><h3>'+p.name+'</h3>'
+    +'<div class="meta">'+p.addr+'<br>Suggested stay: '+p.stay+'</div>'
+    +'<p>'+p.desc+'</p>'
+    +(p.sig?'<p class="sig"><b>Signature: </b>'+p.sig+'</p>':"")
+    +'<div class="foot"><span class="stars" aria-label="Recommendation: '+p.stars+' stars">'+stars(p.stars)+'</span>'
+    +'<button type="button" class="mapbtn" data-place="'+i+'">View on map</button></div></div>';
+  return el;
+}
+var spotGrid=document.getElementById("spotGrid"), foodGrid=document.getElementById("foodGrid"), historyGrid=document.getElementById("historyGrid");
+PLACES.forEach(function(p,i){
+  if(p.cat==="spot"&&p.grp==="history")historyGrid.appendChild(guideCard(p,i));
+  else if(p.cat==="spot")spotGrid.appendChild(guideCard(p,i));
+  if(p.cat==="food")foodGrid.appendChild(guideCard(p,i));
+});
+/* ---- */
+var foodExtra=document.getElementById("foodExtra");
+if(foodExtra&&foodGrid.lastElementChild){
+  var lastFood=foodGrid.lastElementChild;
+  while(foodExtra.firstElementChild)foodGrid.insertBefore(foodExtra.firstElementChild,lastFood);
+  foodExtra.remove();
+}
+
+/* ---- */
+var list=document.getElementById("list"), rows=[];
+PLACES.forEach(function(p,i){
+  var card=document.createElement("article");
+  card.className="card"; card.dataset.cat=p.cat; card.tabIndex=0;
+  card.setAttribute("aria-label",p.name);
+  var gurl=(window.MapHelpers&&MapHelpers.mapsSearchUrl({label:p.name,address:p.addr,locality:"Kaohsiung City"}))||("https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.name+" "+p.addr));
+  card.innerHTML='<div class="card-top"><div class="num '+p.cat+'">'+(i+1)+'</div><div><h3>'+p.name+'<span class="chip">'+CAT[p.cat]+'</span></h3><div class="addr">'+p.addr+'</div></div></div>'
+    +'<p>'+p.desc+'</p>'
+    +(p.sig?'<p class="sig"><b>Signature: </b>'+p.sig+'</p>':"")
+    +'<div class="links"><a href="'+gurl+'" target="_blank" rel="noopener">Open in Google Maps</a></div>';
+  list.appendChild(card); rows.push(card);
+});
+var map=null, mapInited=false, pendingSelect=null;
+function highlight(i,scroll){
+  rows.forEach(function(r,j){r.classList.toggle("map-selected",j===i);});
+  if(scroll&&i!==null){rows[i].scrollIntoView({block:"nearest",behavior:"smooth"});}
+}
+function showFallback(){
+  document.getElementById("map").style.display="none";
+  document.getElementById("mapFallback").style.display="block";
+  document.querySelector(".map-note").firstChild.textContent="Red markers show the locations of sights, food spots, and transport; for detailed locations, click the Google Maps link on each list card.";
+  document.getElementById("attr").innerHTML=' <a href="https://www.facebook.com/maps/attribution_terms" target="_blank" rel="noopener">© OpenStreetMap contributors, Map Data Legal Notices</a>';
+}
+function initMap(){
+  if(mapInited)return; mapInited=true;
+  try{
+    map=MapHelpers.mountMap(document.getElementById("map"),{
+      places:PLACES.map(function(p){return{label:p.name,lat:p.lat,lng:p.lng};}),
+      baseStyle:"light",
+      marker:function(place,i,on){return '<div class="pin pin--'+PLACES[i].cat+(on?" pin--on":"")+'"><span>'+(i+1)+'</span></div>';},
+      onSelectPlace:function(i){
+        if(i!==null&&rows[i].hidden){setFilter("all");}
+        highlight(i,true);
+      }
+    },showFallback);
+  }catch(e){showFallback();}
+  if(pendingSelect!==null){selectPlace(pendingSelect);pendingSelect=null;}
+}
+function selectPlace(i){
+  if(rows[i].hidden)setFilter("all");
+  highlight(i,true);
+  if(map&&map.selectPlace)map.selectPlace(i);
+}
+rows.forEach(function(row,i){
+  function pick(ev){ if(ev.target.closest("a"))return; highlight(i,false); if(map&&map.selectPlace)map.selectPlace(i); }
+  row.addEventListener("click",pick);
+  row.addEventListener("keydown",function(ev){if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();pick(ev);}});
+});
+var countEl=document.getElementById("count");
+function setFilter(f){
+  document.querySelectorAll(".filters button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.filter===f));});
+  var n=0;
+  rows.forEach(function(r){var show=(f==="all"||r.dataset.cat===f);r.hidden=!show;if(show)n++;});
+  countEl.textContent="Total: "+n+" places";
+}
+document.querySelectorAll(".filters button").forEach(function(b){
+  b.addEventListener("click",function(){setFilter(b.dataset.filter);});
+});
+setFilter("all");
+
+/* ---- */
+var tabs=document.querySelectorAll(".mainnav button[data-tab]");
+function showTab(name,scrollTop){
+  tabs.forEach(function(b){b.setAttribute("aria-selected",String(b.dataset.tab===name));});
+  var cur=document.querySelector('.mainnav .menu button[data-tab="'+name+'"]'), menu=document.querySelector(".mainnav .menu");
+  if(cur&&menu&&menu.scrollWidth>menu.clientWidth){menu.scrollTo({left:cur.offsetLeft-menu.offsetLeft-(menu.clientWidth-cur.clientWidth)/2,behavior:"smooth"});}
+  ["home","guide","food","video","gallery","story","topic","about","sitemap","refs"].forEach(function(n){
+    document.getElementById("panel-"+n).hidden=(n!==name);
+  });
+  var hb=document.getElementById("homeBanner"); if(hb)hb.hidden=(name!=="home");
+  var hh=document.getElementById("homeHero"); if(hh)hh.hidden=(name!=="home");
+  if(name==="refs")initMap();
+  if(name!=="video")document.querySelectorAll("#panel-video video").forEach(function(v){if(!v.paused)v.pause();});
+  if(scrollTop!==false)window.scrollTo({top:0,behavior:"smooth"});
+  try{history.replaceState(null,"","#"+name);}catch(e){}
+}
+tabs.forEach(function(b){b.addEventListener("click",function(){showTab(b.dataset.tab);});});
+document.querySelectorAll("[data-goto-tab]").forEach(function(b){
+  b.addEventListener("click",function(){
+    showTab(b.dataset.gotoTab,false);
+    var anchor=b.dataset.gotoAnchor?document.getElementById(b.dataset.gotoAnchor):null;
+    if(anchor)anchor.scrollIntoView({behavior:"smooth"});
+    else window.scrollTo({top:0,behavior:"smooth"});
+  });
+});
+document.querySelectorAll(".mapbtn[data-place]").forEach(function(b){
+  b.addEventListener("click",function(){
+    var i=parseInt(b.dataset.place,10);
+    var wasInited=mapInited;
+    pendingSelect=i;
+    showTab("refs",false);
+    if(wasInited){
+      if(rows[i].hidden)setFilter("all");
+      highlight(i,false);
+      if(map&&map.selectPlace)map.selectPlace(i);
+      pendingSelect=null;
+    }
+    var sec=document.getElementById("refs-map");
+    if(sec)sec.scrollIntoView({behavior:"smooth"});
+  });
+});
+/* ---- */
+document.querySelectorAll(".subnav a").forEach(function(a){
+  a.addEventListener("click",function(ev){
+    ev.preventDefault();
+    var t=document.querySelector(a.getAttribute("href"));
+    if(t)t.scrollIntoView({behavior:"smooth"});
+  });
+});
+/* ---- */
+var lb=document.getElementById("lightbox"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap");
+document.querySelectorAll(".gal-grid img, figure.photo img, figure.photo-wide img, .quote .quote-photos img").forEach(function(im){
+  im.addEventListener("click",function(){
+    lbImg.src=im.src; lbImg.alt=im.alt;
+    var fig=im.closest("figure"),cap=fig?fig.querySelector("figcaption"):null;
+    lbCap.textContent=cap?cap.textContent:"";
+    lb.classList.add("open");
+  });
+});
+function closeLb(){lb.classList.remove("open");lbImg.removeAttribute("src");}
+document.getElementById("lbClose").addEventListener("click",closeLb);
+lb.addEventListener("click",function(ev){if(ev.target===lb)closeLb();});
+document.addEventListener("keydown",function(ev){if(ev.key==="Escape")closeLb();});
+/* ---- */
+(function(){
+  var banner=document.getElementById("homeBanner"); if(!banner)return;
+  var slides=banner.querySelectorAll(".slide"),dots=banner.querySelectorAll(".dots button");
+  if(!slides.length)return;
+  var idx=0,timer=null,hoverPaused=false;
+  function go(n){
+    idx=(n+slides.length)%slides.length;
+    slides.forEach(function(s,i){s.classList.toggle("on",i===idx);s.setAttribute("aria-hidden",String(i!==idx));});
+    dots.forEach(function(d,i){d.setAttribute("aria-current",String(i===idx));});
+  }
+  function stop(){if(timer){clearTimeout(timer);timer=null;}}
+  /* ---- */
+  function schedule(){stop();timer=setTimeout(tick,3000);}
+  function tick(){
+    timer=null;
+    if(!banner.hidden&&!document.hidden&&!hoverPaused)go(idx+1);
+    schedule();
+  }
+  /* ---- */
+  function manual(n){go(n);hoverPaused=false;schedule();}
+  banner.querySelector(".prev").addEventListener("click",function(){manual(idx-1);});
+  banner.querySelector(".next").addEventListener("click",function(){manual(idx+1);});
+  dots.forEach(function(d,i){d.addEventListener("click",function(){manual(i);});});
+  /* ---- */
+  banner.addEventListener("pointerenter",function(e){if(e.pointerType==="touch")return;hoverPaused=true;stop();});
+  banner.addEventListener("pointerleave",function(e){if(e.pointerType==="touch")return;hoverPaused=false;schedule();});
+  /* ---- */
+  if(window.MutationObserver){
+    new MutationObserver(function(){
+      if(banner.hidden){stop();}
+      else{hoverPaused=false;schedule();}
+    }).observe(banner,{attributes:true,attributeFilter:["hidden"]});
+  }
+  /* ---- */
+  document.addEventListener("visibilitychange",function(){
+    if(!document.hidden){hoverPaused=false;schedule();}
+  });
+  window.addEventListener("pageshow",function(){hoverPaused=false;schedule();});
+  var tx=null,swiped=false;
+  banner.addEventListener("touchstart",function(e){tx=e.changedTouches[0].clientX;swiped=false;},{passive:true});
+  banner.addEventListener("touchend",function(e){
+    if(tx===null)return;
+    var dx=e.changedTouches[0].clientX-tx; tx=null;
+    if(Math.abs(dx)>40){swiped=true;manual(idx+(dx<0?1:-1));}
+  },{passive:true});
+  /* ---- */
+  var slideLink=banner.querySelector(".slide a");
+  if(slideLink)slideLink.addEventListener("click",function(e){if(swiped){e.preventDefault();swiped=false;}});
+  go(0); schedule();
+})();
+var start=(location.hash||"").replace("#","");
+if(["home","guide","food","video","gallery","story","topic","about","sitemap","refs"].indexOf(start)>=0)showTab(start,false);
+else if(start==="guide-food")showTab("food",false);
+else if(start==="map"){showTab("refs",false);var mapSec=document.getElementById("refs-map");if(mapSec)mapSec.scrollIntoView();}
+</script>
+</body>
+</html>
